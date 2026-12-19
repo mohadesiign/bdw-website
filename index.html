@@ -1,0 +1,1001 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Baghdad Design Week 2026</title>
+<meta name="description" content="Baghdad Design Week 2026: programme, exhibitions, partners and team. Review version.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<style>
+:root{color-scheme:light;
+  --bg:#FFFFFF;--ink:#2E1D16;--mut:#76604E;
+  --line:#E6DED3;--card:#FFFFFF;--cb:#FFFFFF;--soft:#F5F1EC;
+  --brown:#382318;--cream:#F4E2C2;--tan:#E0C592;--blue:#85C6E1;--dblue:#70B2C7;--dark:#2E1D16;
+  --li:inline-block;--lc:none;
+  --pad:max(5vw,16px,env(safe-area-inset-left,0px));--padr:max(5vw,16px,env(safe-area-inset-right,0px));
+  --panel:polygon(20.86% 0,79.14% 0,79.14% 12.04%,93.71% 12.04%,93.71% 25.13%,100% 25.13%,100% 75.08%,93.71% 75.08%,93.71% 87.96%,79.14% 87.96%,79.14% 100%,20.86% 100%,20.86% 87.96%,6.29% 87.96%,6.29% 75.08%,0 75.08%,0 25.13%,6.29% 25.13%,6.29% 12.04%,20.86% 12.04%)}
+:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:130px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "IBM Plex Sans Arabic",system-ui,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+html:not([lang=ar]) .ar,html[lang=ar] .en{display:none!important}
+.li{display:var(--li)}.lc{display:var(--lc)}
+.dk{--li:none;--lc:inline-block}.lt{--li:inline-block;--lc:none}
+a{color:inherit}
+h1,h2,h3,h4,p{margin:0}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--dblue);outline-offset:2px}
+.band{padding-block:clamp(32px,4.5vw,64px);padding-left:var(--pad);padding-right:var(--padr)}
+.wrap{max-width:1240px;margin-inline:auto}
+.both{display:flex;flex-direction:column;gap:.1em;font-weight:600;line-height:1.05;font-size:clamp(32px,4.6vw,50px);letter-spacing:-.01em}
+.both .x-ar{font-size:.62em;font-weight:500;opacity:.72}
+html[lang=ar] .both .x-ar{order:-1;font-size:1em;font-weight:600;opacity:1}
+html[lang=ar] .both .x-en{font-size:.55em;font-weight:500;opacity:.72}
+.lead{font-size:clamp(18px,2vw,21px);line-height:1.55;max-width:62ch}
+.mut{color:var(--mut)}
+main p,footer p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.when,.st,.meta,.who,.empty p,.ro,.wk,.note{text-align:start!important}
+h2.sec{font-size:clamp(24px,2.6vw,30px);font-weight:600;line-height:1.15;margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;font-weight:600;font-size:15.5px;line-height:1;font-family:inherit;text-decoration:none;border-radius:2px;border:1px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer}
+.btn.pri{background:var(--ink);color:var(--bg)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+
+/* header: one bar like the original site: logo, menu items, then search, my page, language, take part, with the dates under them */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top,0px);background:var(--brown);z-index:31}
+/* brown header: the header's own colours (menus and search panel follow them) */
+.top{--bg:var(--brown);--ink:var(--cream);--mut:#CDB79A;--line:#5A3F30;--soft:#4A3022;background:var(--brown);color:var(--cream)}
+.top .sp input{background:#2A1B13;border-color:#8A6E58}
+.hd{position:relative;border-bottom:1px solid var(--line);padding:0 var(--padr) 0 var(--pad)}
+.hd .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"brand nav ut";align-items:center;column-gap:clamp(16px,2.4vw,36px);min-height:80px}
+.brand{grid-area:brand;display:flex;align-items:center}
+.brand img{height:56px;width:auto}
+.nav{grid-area:nav;display:flex;align-items:center;gap:2px}
+.nav>a,.dd>button{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 12px;font-weight:500;font-size:15.5px;line-height:1;font-family:inherit;color:var(--ink);background:none;border:0;text-decoration:none;cursor:pointer;border-radius:2px;white-space:nowrap}
+.nav>a:hover,.dd>button:hover{background:var(--soft)}
+.nav [aria-current=page],.dd.cur>button{box-shadow:inset 0 -3px 0 var(--blue)}
+.dd{position:relative}
+.menu{position:absolute;top:100%;inset-inline-start:0;min-width:240px;display:none;flex-direction:column;padding:6px;background:var(--bg);border:1px solid var(--line);box-shadow:0 12px 28px rgb(0 0 0/.14);z-index:5}
+.menu a{padding:11px 12px;text-decoration:none;border-radius:2px;font-size:15px;white-space:nowrap}
+.menu a:hover{background:var(--soft)}
+.dd.open .menu{display:flex;animation:drop .18s ease both}
+.dd.open>button{background:var(--soft)}
+@keyframes drop{from{opacity:0;transform:translateY(-6px)}}
+.ut{grid-area:ut;display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.ur{display:flex;align-items:center;gap:2px}
+.ub{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 10px;font-weight:500;font-size:14.5px;line-height:1;font-family:inherit;color:var(--ink);background:none;border:0;text-decoration:none;cursor:pointer;border-radius:2px;white-space:nowrap}
+.ub:hover{background:var(--soft)}
+.ub svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
+.cnt{display:inline-block;min-width:1.6em;padding:3px 5px;background:var(--blue);color:var(--dark);border-radius:2px;text-align:center;font-size:12.5px;font-weight:600}
+.cta{min-height:44px;padding:0 16px;margin-inline-start:6px;display:inline-flex;align-items:center;font-weight:600;font-size:15px;line-height:1;font-family:inherit;background:var(--ink);color:var(--bg);text-decoration:none;border-radius:2px;white-space:nowrap}
+.ud{font-size:13px;font-weight:600;color:var(--mut);padding-inline-end:4px;white-space:nowrap}
+.sp{border-bottom:1px solid var(--line);padding:16px var(--padr) 20px var(--pad);background:var(--bg);animation:drop .2s ease both}
+.sp .wrap{display:flex;flex-direction:column;gap:12px}
+.sp input{font-size:17px;line-height:1.4;font-family:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--mut);border-radius:2px;padding:12px 14px;width:100%}
+.sr{display:flex;flex-direction:column;max-height:50vh;overflow:auto}
+.sr a{display:flex;flex-direction:column;padding:10px 4px;border-bottom:1px solid var(--line);text-decoration:none}
+.sr a b{font-weight:600}
+.sr a span{font-size:14px;color:var(--mut)}
+@media (max-width:1120px){
+  .hd .wrap{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"brand ut" "nav nav";min-height:0;padding-top:10px}
+  .nav{border-top:1px solid var(--line);margin-top:10px;padding:4px 0;overflow-x:auto;scrollbar-width:none}
+  .nav::-webkit-scrollbar{display:none}
+  .dd{position:static}
+  .menu{left:0;right:0;inset-inline-start:0;top:100%;flex-direction:row;flex-wrap:wrap;gap:4px;padding:10px var(--padr) 12px var(--pad);border-width:1px 0 1px 0}
+}
+@media (max-width:600px){
+  .brand img{height:46px}
+  .ub .lb{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .ub{padding:0 8px}
+  .cta{padding:0 12px;font-size:14px}
+  .ud{font-size:12px}
+  .nav>a,.dd>button{padding:0 8px;font-size:14.5px;gap:5px}
+  .nav{gap:0}
+  .menu a{font-size:14.5px;padding:10px}
+}
+
+/* loading: splash on first open, a pixel bar and content rising in on every page change */
+.splash{position:fixed;inset:0;z-index:100;background:var(--brown);display:grid;place-items:center;animation:gone .45s ease 2.2s forwards}
+.splash.done{animation:gone .45s ease forwards}
+.splash>div{display:flex;flex-direction:column;align-items:center;gap:26px}
+.splash img{width:min(48vw,250px);height:auto}
+.px{display:grid;grid-template-columns:repeat(12,clamp(10px,2.2vw,16px));gap:3px}
+.px i{height:clamp(16px,3.2vw,24px);background:var(--c);opacity:.12;animation:pxOn 1.1s steps(1) infinite;animation-delay:calc(var(--i) * 75ms)}
+@keyframes pxOn{0%{opacity:.12}8%{opacity:1}55%{opacity:1}63%{opacity:.12}}
+@keyframes gone{to{opacity:0;visibility:hidden}}
+.ld{position:fixed;left:0;right:0;top:0;height:7px;z-index:60;display:grid;grid-template-columns:repeat(24,1fr);pointer-events:none}
+.ld i{background:var(--c);transform:scaleY(0);transform-origin:top;animation:ldOn .01s steps(1) forwards;animation-delay:calc(var(--i) * 18ms)}
+@keyframes ldOn{to{transform:scaleY(1)}}
+.ld.out{animation:fadeOut .25s ease forwards}
+@keyframes fadeOut{to{opacity:0}}
+#view{transition:opacity .14s ease}
+#view.leave{opacity:0}
+.rise{animation:rise .55s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--d,0) * 45ms)}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+details.dl[open]>.in{animation:rise .35s ease both}
+.heart.pop svg,.save.pop svg{animation:pop .35s ease}
+@keyframes pop{50%{transform:scale(1.35)}}
+img.fade{opacity:0;transition:opacity .6s ease}img.fade.in{opacity:1}
+.btn,.chip,.cta,.send,.save,.cbtn button{transition:transform .1s}
+.btn:active,.chip:active,.cta:active,.send:active,.save:active,.cbtn button:active{transform:translateY(1px)}
+
+/* motion */
+canvas.fx{display:block;width:100%}
+.rule{height:clamp(26px,3vw,40px)}
+.hero{position:relative;height:clamp(340px,56vh,580px);display:grid;place-items:center;overflow:hidden;background:var(--blue)}
+.hero canvas,.ban canvas,.i26 canvas,.join canvas{position:absolute;inset:0;height:100%}
+.panel{position:relative;width:min(76%,700px);aspect-ratio:1400/955;background:var(--brown);display:grid;place-items:center;clip-path:var(--panel)}
+.panel img{width:46%;height:auto}
+/* home: the logo keeps its size, the box around it is smaller (and always fits the band's height) */
+.hero{--lw:calc(min(76vw,700px) * .46)}
+.hero .panel{width:min(calc(var(--lw) / .64),calc(clamp(340px,56vh,580px) * 1.22))}
+.hero .panel img{width:var(--lw)}
+.ban{position:relative;height:clamp(170px,20vw,250px);overflow:hidden;display:flex;align-items:flex-end;padding:0 var(--padr) clamp(18px,2.5vw,30px) var(--pad)}
+.ban .wrap{position:relative;width:100%}
+.ban .ttl{display:inline-flex;flex-direction:column;gap:4px;padding:14px 20px 16px;background:var(--brown);color:var(--cream);max-width:100%}
+.ban.on-brown .ttl{background:var(--cream);color:var(--dark)}
+.ban .ttl .both{font-size:clamp(28px,4vw,44px)}
+.ban .ttl small{font-size:15px;font-weight:500;opacity:.85}
+
+/* home */
+.when{font-size:clamp(19px,2.4vw,26px);line-height:1.3;margin-top:14px;font-weight:500}
+.cols{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:clamp(20px,3vw,36px)}
+dl{margin:0}
+dl div{border-top:1px solid var(--line);padding:10px 0 12px;display:grid;grid-template-columns:11em minmax(0,1fr);gap:12px}
+dt{color:var(--mut);font-size:14px;padding-top:2px}
+dd{margin:0;font-weight:500}
+.figs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;margin-top:clamp(24px,3.5vw,40px);background:var(--line);border:2px solid var(--line)}
+.figs div{background:var(--bg);padding:14px 14px 12px}
+.figs b{display:block;font-size:clamp(34px,4.2vw,54px);line-height:1;font-weight:600}
+.figs div:nth-child(5){background:var(--blue);color:var(--dark)}
+.cols.home .figs{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:4px;align-self:start}
+.hls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.hl{text-decoration:none;display:flex;flex-direction:column;gap:10px}
+.hl .im{aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden;background:var(--c)}
+.hl .im img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.hl:hover .im img{transform:scale(1.04)}
+.hl .im i{width:58%;aspect-ratio:1400/955;background:var(--k);clip-path:var(--panel)}
+.hl b{font-size:18px;font-weight:600}
+.hl span{font-size:14.5px;color:var(--mut);margin-top:-6px}
+.bb{background:var(--brown);color:var(--cream)}
+.bb .mut{color:#CDB79A}
+.cream{background:var(--cb)}
+.blue{background:var(--blue);color:var(--dark)}
+.orgs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:clamp(24px,3vw,40px)}
+.org .lg{height:64px;display:flex;align-items:center}
+.org .lg img{height:56px;width:auto;max-width:100%}
+.org .role{margin-top:18px;font-size:14px;border-top:1px solid #6B5040;padding-top:10px}
+.org h3{font-size:21px;font-weight:600;margin-top:2px}
+.org p{margin-top:8px;font-size:15.5px;color:#E9D7B8}
+
+/* programme */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:24px}
+.tabs a{padding:12px 16px;text-decoration:none;font-weight:600;border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a[aria-current=page]{border-color:var(--ink)}
+.fmts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.fmts div{border-top:3px solid var(--ink);padding-top:10px}
+.fmts h3{font-size:18px;font-weight:600}
+.fmts p{font-size:14.5px;margin-top:4px}
+.wk{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin-top:0;padding:12px 16px;background:var(--card)}
+.wk a{font-weight:600}
+.fl{margin-top:24px;display:flex;flex-direction:column;gap:10px}
+.fl .row{display:grid;grid-template-columns:4.4em minmax(0,1fr);gap:8px;align-items:start}
+.fl .row>span{font-size:14px;color:var(--mut);padding-top:11px}
+.fl .chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{flex:none;min-height:42px;padding:0 14px;font-weight:500;font-size:14.5px;line-height:1;font-family:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:2px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cnt-row{display:flex;justify-content:space-between;align-items:center;margin-top:18px;font-size:15px}
+.cnt-row button{background:none;border:0;color:var(--ink);text-decoration:underline;cursor:pointer;font:inherit;min-height:44px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:12px}
+.card{display:flex;flex-direction:column;gap:8px;padding:16px 16px 18px;background:var(--card);border-top:6px solid var(--c)}
+.ctop{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500}
+.tag i{width:12px;height:12px;background:var(--c)}
+.card h3{font-size:18.5px;font-weight:600;line-height:1.3}
+.card h3 a{text-decoration:none}
+.card h3 a:hover{text-decoration:underline}
+.meta{font-size:14.5px;font-weight:500}
+.who{font-size:14.5px;color:var(--mut)}
+.more{margin-top:auto;font-weight:600;font-size:14.5px}
+.heart{width:44px;height:44px;flex:none;display:grid;place-items:center;background:none;border:0;cursor:pointer;color:var(--ink)}
+.heart svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2}
+.heart[aria-pressed=true] svg{fill:currentColor}
+.t-enc{--c:var(--brown)}.t-exp{--c:var(--tan)}.t-frm{--c:var(--blue)}.t-music{--c:var(--dblue)}.t-open{--c:#B39A72}
+.venue{display:flex;flex-direction:column;gap:6px;padding:18px;background:var(--card);border-inline-start:6px solid var(--blue)}
+.venue b{font-size:18px;font-weight:600}
+.venue a{font-weight:600}
+.sess{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);margin-top:20px}
+.sess h1{font-size:clamp(28px,3.6vw,42px);line-height:1.12;font-weight:600;margin-top:10px}
+.sess .th{margin-top:16px}
+.ppl{margin-top:16px;border-top:1px solid var(--line)}
+.ppl div{padding:10px 0;border-bottom:1px solid var(--line)}
+.ppl b{display:block;font-weight:600}
+.ppl span{display:block;font-size:14.5px;color:var(--mut)}
+.side{display:flex;flex-direction:column;gap:16px}
+.side dl div{grid-template-columns:8.5em minmax(0,1fr)}
+.save{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 16px 0 8px;font-weight:600;font-size:15px;line-height:1;font-family:inherit;border:1px solid var(--ink);background:none;color:var(--ink);border-radius:2px;cursor:pointer;align-self:flex-start}
+.save svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2}
+.save[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.save[aria-pressed=true] svg{fill:currentColor}
+.back{display:inline-block;font-weight:600;font-size:15px;padding:10px 0}
+
+/* Iraq 2126 and the other exhibitions */
+.i26{position:relative;height:clamp(190px,24vw,300px);display:grid;place-items:center;overflow:hidden;background:var(--brown)}
+.i26 .panel{background:var(--cream);color:var(--dark);width:min(62%,440px)}
+.i26 .panel div{text-align:center;font-weight:700;line-height:1;font-size:clamp(28px,5vw,60px)}
+.i26 .panel span{display:block}.i26 .panel .s{font-size:.5em;font-weight:600;margin-top:.15em}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.note{display:block;padding:14px 16px;background:var(--card);border-inline-start:6px solid var(--blue)}
+h3.sub{font-size:20px;font-weight:600;margin-top:clamp(24px,3.5vw,40px)}
+.car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin-top:14px}
+.car figure{margin:0;flex:0 0 clamp(200px,24vw,280px);scroll-snap-align:start}
+.car img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;background:var(--card)}
+.car figcaption{font-size:15px;font-weight:500;margin-top:8px}
+.cbtn{display:flex;gap:8px;margin-top:8px}
+.cbtn button{min-width:44px;min-height:44px;font-weight:600;font-size:18px;line-height:1;font-family:inherit;background:var(--ink);color:var(--bg);border:0;border-radius:2px;cursor:pointer}
+.dls{margin-top:clamp(20px,3vw,32px);border-top:1px solid var(--line)}
+details.dl{border-bottom:1px solid var(--line)}
+details.dl>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;min-height:56px;padding:6px 0;font-weight:600;font-size:18px}
+details.dl>summary::-webkit-details-marker{display:none}
+details.dl>summary::before{content:"";flex:none;width:12px;height:12px;background:var(--blue)}
+details.dl[open]>summary::before{background:currentColor}
+details.dl>summary small{font-weight:400;font-size:15px;opacity:.7}
+details.dl>summary::after{content:"+";margin-inline-start:auto;font-size:28px;font-weight:300;line-height:1;transition:transform .2s}
+details.dl[open]>summary::after{transform:rotate(45deg)}
+details.dl>.in{padding:2px 0 22px}
+.names{columns:4 13em;column-gap:24px;font-size:15px}
+.names div{break-inside:avoid;padding:3px 0}
+.jury{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px}
+.jury div{border-top:1px solid var(--line);padding:10px 0 12px}
+.jury b{display:block;font-weight:600}
+.jury span{font-size:14.5px;color:var(--mut)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:12px;margin-top:24px}
+.tile{background:var(--card);padding:16px;display:flex;flex-direction:column;gap:6px;min-height:104px}
+.tile b{font-weight:600;font-size:17px;line-height:1.3}
+.tile span{font-size:14px;color:var(--mut);margin-top:auto}
+.tile i{width:22px;height:22px;background:var(--c,var(--tan))}
+
+/* about, team, partners */
+.core{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;margin-top:24px}
+.core div{border-top:1px solid var(--line);padding:12px 0 16px}
+.core b{display:block;font-size:18px;font-weight:600}
+.core span{display:block;font-size:15px}
+.core small{display:block;font-size:14px;color:var(--mut);margin-top:2px}
+.teams{display:flex;flex-wrap:wrap;gap:8px}
+.teams span{background:var(--card);padding:8px 14px;font-weight:500}
+.pw{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:26px 8px;margin-top:clamp(16px,2.5vw,28px)}
+.ps{display:grid;grid-template-columns:subgrid;row-gap:8px;align-content:start}
+.ps h3{grid-column:1/-1;display:flex;align-items:flex-end;flex-wrap:wrap;gap:0 6px;min-height:2.7em;font-size:14px;font-weight:500;line-height:1.25;padding-bottom:6px;border-bottom:1px solid var(--ink)}
+.ps h3 small{font-weight:300;font-size:14px;color:var(--mut)}
+.pc{height:76px;display:grid;place-items:center;padding:8px;background:var(--card)}
+.pc img{max-width:86%;width:auto;object-fit:contain}
+.pn{font-weight:300;font-size:14px;line-height:1.3;text-align:center}
+.s1{grid-column:span 1}.s2{grid-column:span 2}.s3{grid-column:span 3}.s4{grid-column:span 4}
+.s5{grid-column:span 5}.s6{grid-column:span 6}.s7{grid-column:span 7}.s8{grid-column:span 8}
+
+/* archive, media, empty states */
+.eds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ed{text-decoration:none;display:flex;flex-direction:column;gap:10px}
+.ed .im{aspect-ratio:4/3;background:var(--brown);display:grid;place-items:center}
+.ed .im img{width:46%}
+.ed b{font-size:20px;font-weight:600}
+.ed p{font-size:15px}
+.links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.links a{display:flex;flex-direction:column;gap:4px;padding:16px;background:var(--card);text-decoration:none;border-top:4px solid var(--blue)}
+.links a b{font-weight:600;font-size:17px}
+.links a span{font-size:14px;color:var(--mut)}
+.empty{display:flex;align-items:center;gap:20px;padding:28px;background:var(--card);max-width:760px}
+.empty i{flex:none;width:84px;aspect-ratio:1400/955;background:var(--tan);clip-path:var(--panel)}
+.empty p{font-size:17px}
+
+/* white backgrounds everywhere: cards and boxes get a hairline instead of a beige tint */
+.card{border:1px solid var(--line);border-top:4px solid var(--c);padding:0;gap:0}
+.cimg{position:relative;aspect-ratio:16/10;background:var(--soft);overflow:hidden}
+.cimg .pic{position:absolute;inset:0;display:grid;place-items:center}
+.cimg .pic img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .cimg .pic img{transform:scale(1.04)}
+.cimg .pic i{width:36%;aspect-ratio:1400/955;background:var(--c);clip-path:var(--panel)}
+.cimg .tag{position:absolute;top:10px;inset-inline-start:10px;background:var(--bg);padding:6px 10px;border-radius:2px}
+.cimg .heart{position:absolute;top:6px;inset-inline-end:6px;width:40px;height:40px;background:var(--bg);border-radius:50%}
+.cbody{display:flex;flex-direction:column;gap:8px;padding:14px 16px 18px;flex:1}
+/* gallery card: a pixel strip on top, a mosaic of the day's photos (or four placeholders) */
+.gcard{border-top:1px solid var(--line)}
+.gcard::before{content:"";display:block;height:4px;margin:-1px -1px 0;background:linear-gradient(90deg,var(--brown) 0 25%,var(--tan) 0 50%,var(--blue) 0 75%,var(--dblue) 0)}
+.gcard .tag i{background:linear-gradient(90deg,var(--brown) 0 50%,var(--blue) 0)}
+.mos{position:absolute;inset:0;display:grid;gap:2px;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+.mos img{width:100%;height:100%;object-fit:cover}
+.mos.n1 img{grid-column:1/-1;grid-row:1/-1}.mos.n2 img{grid-row:1/-1}.mos.n3 img:first-child{grid-row:1/-1}
+.mos.ph4{inset:18% 22%;gap:10px}
+.mos.ph4 i{display:block;width:100%;height:100%;clip-path:var(--panel);background:var(--tan)}
+.mos.ph4 i:nth-child(2){background:var(--blue)}.mos.ph4 i:nth-child(3){background:var(--brown)}.mos.ph4 i:nth-child(4){background:var(--dblue)}
+.venue,.note,.st[data-k=ok]{border:1px solid var(--line);border-inline-start:6px solid var(--blue)}
+.tile,.pc,.empty,.wk,.teams span,.ph-open,.hl .im{border:1px solid var(--line)}
+.links a{border:1px solid var(--line);border-top:4px solid var(--blue)}
+.chip:not([aria-pressed=true]):hover,.ck:not(:has(input:checked)):hover{background:var(--soft)}
+
+/* the week in people (home) */
+.wip .big{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center;margin-top:clamp(20px,3vw,32px)}
+.wip .n{display:block;font-size:clamp(64px,10vw,132px);font-weight:600;line-height:.9;letter-spacing:-.02em}
+.wip .big p{margin-top:12px;max-width:40ch}
+.bars{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(4px,1vw,10px);align-items:end;height:200px}
+.bars div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:100%}
+.bars b{font-size:14px;font-weight:600}
+.bars i{display:block;width:100%;height:var(--h);background:var(--dblue);border-radius:4px 4px 0 0}
+.bars div:first-child i{background:var(--brown)}
+.bars span{font-size:13px;color:var(--mut)}
+.wip .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--line);border:2px solid var(--line)}
+.wip .stats div{background:var(--cb);padding:14px}
+.wip .stats b{display:block;font-size:clamp(30px,3.6vw,44px);line-height:1;font-weight:600}
+.wip .src{font-size:14px;color:var(--mut);margin-top:10px}
+
+/* photo spaces */
+.phs{margin-top:clamp(32px,4vw,48px)}
+.phs h2 a{text-decoration:none}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px}
+.pgrid.slots{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ph{margin:0;position:relative}
+.ph-open{display:block;width:100%;padding:0;border:0;background:var(--card);cursor:zoom-in}
+.ph img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.ph-rm{position:absolute;top:8px;inset-inline-end:8px;min-height:36px;padding:0 10px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:2px;font-weight:600;font-size:13.5px;cursor:pointer}
+.ph-slot{aspect-ratio:4/3;background:var(--card);display:grid;place-items:center;border:1px dashed var(--line)}
+.ph-slot i{width:34%;aspect-ratio:1400/955;background:var(--line);clip-path:var(--panel)}
+.ph-note{margin-top:10px;font-size:15px}
+.ph-add{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px}
+.lbx{position:fixed;inset:0;z-index:90;background:rgb(20 12 8/.92);display:grid;place-items:center;padding:clamp(16px,4vw,48px);animation:drop .2s ease both}
+.lbx img{max-width:100%;max-height:84vh;object-fit:contain}
+.lbx button{position:absolute;top:16px;inset-inline-end:16px;min-height:44px;padding:0 16px;background:var(--cream);color:var(--dark);border:0;border-radius:2px;font-weight:600;font-size:15px;cursor:pointer}
+html.switching main,html.switching footer,html.switching .hd .wrap{opacity:0}
+main,footer,.hd .wrap{transition:opacity .16s ease}
+@media (max-width:900px){.wip .big{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.bars{height:160px}.bars b{font-size:12.5px}.bars span{font-size:12px}}
+
+/* take part */
+.join{position:relative;overflow:hidden;background:var(--blue);padding-block:clamp(32px,5vw,72px);padding-left:var(--pad);padding-right:var(--padr)}
+.join .card2{position:relative;max-width:900px;margin-inline:auto;background:var(--bg);color:var(--ink);padding:clamp(22px,4vw,52px)}
+.join .lead{margin-top:18px}
+.fg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px;margin-top:28px}
+.fg .full{grid-column:1/-1}
+.fg label{display:flex;flex-direction:column;gap:6px;font-weight:500;font-size:15px}
+.fg input[type=text],.fg input[type=email],.fg input[type=tel],.fg textarea,.nl input{font-size:16px;line-height:1.4;font-family:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--mut);border-radius:2px;padding:10px 12px;min-height:46px;width:100%}
+.fg textarea{min-height:110px;resize:vertical}
+.fg legend{font-weight:500;font-size:15px;margin-bottom:8px;padding:0}
+.fg fieldset{border:0;margin:0;padding:0}
+.cks{display:flex;flex-wrap:wrap;gap:8px}
+.ck{display:inline-flex!important;flex-direction:row!important;align-items:center;gap:8px!important;min-height:44px;padding:0 14px;background:var(--card);border:1px solid var(--line);border-radius:2px;cursor:pointer;font-weight:400!important}
+.ck:has(input:checked){background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ck input,.ok input{width:18px;height:18px;accent-color:var(--dblue);margin:0}
+.ok{display:flex!important;flex-direction:row!important;align-items:flex-start;gap:10px!important;font-weight:400!important}
+.ok input{margin-top:3px;flex:none}
+.send{min-height:48px;padding:0 24px;font-weight:600;font-size:16px;line-height:1;font-family:inherit;color:var(--bg);background:var(--ink);border:0;border-radius:2px;cursor:pointer;justify-self:start}
+.send:disabled{opacity:.6;cursor:wait}
+.st{min-height:1.5em;font-weight:500}
+.st[data-k=ok]{padding:12px 14px;background:var(--card);border-inline-start:6px solid var(--blue)}
+.st[data-k=err]{color:#9A3412}
+.priv{font-size:14px;color:var(--mut)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* footer (three columns, as on the other site) */
+.ft{background:var(--brown);color:var(--cream);padding:clamp(32px,4vw,56px) var(--padr) 24px var(--pad)}
+.ft .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.ft .g>div{border-inline-start:1px solid #6B5040;padding-inline-start:clamp(16px,2vw,28px)}
+.ft .g>div:first-child{border:0;padding:0}
+.ft h2{font-size:18px;font-weight:600;margin-bottom:10px}
+.ft p,.ft li{font-size:15px;color:#E9D7B8}
+.ft ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.ft .logo{height:72px;width:auto;margin-bottom:12px}
+.fbtn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;margin-top:14px;font-weight:600;font-size:15.5px;background:var(--cream);color:var(--dark);text-decoration:none;border-radius:2px}
+.fbtn:active{transform:translateY(1px)}
+.nl input{flex:1 1 180px;background:#2A1B13;color:var(--cream);border-color:#8A6E58}
+.nl button{min-height:46px;padding:0 16px;font-weight:600;font-size:15px;line-height:1;font-family:inherit;background:var(--cream);color:var(--dark);border:0;border-radius:2px;cursor:pointer}
+.ft .st{margin-top:8px;font-size:14.5px;color:var(--cream)}
+.ft .st[data-k=ok]{background:#4A3022}
+.ft .st[data-k=err]{color:#F5B38A}
+.fb{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;margin-top:32px;padding-top:18px;border-top:1px solid #6B5040}
+.strip{display:flex;flex-wrap:wrap;gap:16px 26px;align-items:center}
+.strip img{height:38px;width:auto}
+.fb small{font-size:14px;color:#CDB79A}
+
+@media (max-width:900px){
+  .cols,.two,.sess{grid-template-columns:minmax(0,1fr)}
+  .figs{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .orgs,.core,.hls{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fmts,.jury,.cards,.eds,.links{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pw{grid-template-columns:repeat(7,minmax(0,1fr))}.s8{grid-column:span 7}
+  .ft .g{grid-template-columns:minmax(0,1fr)}
+  .ft .g>div{border:0;padding:0}
+}
+@media (max-width:600px){
+  dl div{grid-template-columns:minmax(0,1fr);gap:2px}
+  .orgs,.core,.jury,.fg,.cards,.eds,.links,.fmts{grid-template-columns:minmax(0,1fr)}
+  .figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pw{grid-template-columns:repeat(4,minmax(0,1fr))}.s5,.s6,.s7,.s8{grid-column:span 4}
+  .pc{height:62px;padding:6px}.pc img{transform:scale(.8)}.pn{font-size:13px}
+  .ps h3{min-height:calc(3.75em + 6px)}
+  .cols.home .figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .empty{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:420px){.nav>a,.dd>button{padding:0 7px;font-size:14px}}
+@media (prefers-reduced-motion:reduce){details.dl>summary::after,.hl .im img,#view,img.fade{transition:none}.splash,.ld{display:none}.rise,details.dl[open]>.in,.heart.pop svg,.save.pop svg,.menu,.sp{animation:none!important}img.fade{opacity:1}}
+</style>
+
+<div class="splash" id="splash" aria-hidden="true"><div><img src="assets/logos/cream/bdw.svg" alt=""><span class="px"><i style="--i:0;--c:var(--blue)"></i><i style="--i:1;--c:var(--tan)"></i><i style="--i:2;--c:var(--cream)"></i><i style="--i:3;--c:var(--dblue)"></i><i style="--i:4;--c:var(--blue)"></i><i style="--i:5;--c:var(--tan)"></i><i style="--i:6;--c:var(--cream)"></i><i style="--i:7;--c:var(--dblue)"></i><i style="--i:8;--c:var(--blue)"></i><i style="--i:9;--c:var(--tan)"></i><i style="--i:10;--c:var(--cream)"></i><i style="--i:11;--c:var(--dblue)"></i></span></div></div>
+<header class="top dk">
+  <div class="hd"><div class="wrap">
+    <a class="brand" href="#home" aria-label="Baghdad Design Week, home"><img class="li" src="assets/logos/ink/bdw_ar.svg" alt="Baghdad Design Week"><img class="lc" src="assets/logos/cream/bdw_ar.svg" alt="Baghdad Design Week"></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#home" data-r="home"><span class="en">Home</span><span class="ar">الرئيسية</span></a>
+      <div class="dd" data-g="about"><button type="button" aria-haspopup="true" aria-expanded="false"><span class="en">About</span><span class="ar">عن الأسبوع</span></button>
+        <div class="menu"><a href="#about"><span class="en">Overview</span><span class="ar">نظرة عامة</span></a><a href="#letter"><span class="en">Letter from the directors</span><span class="ar">رسالة الإدارة</span></a><a href="#team"><span class="en">Team</span><span class="ar">الفريق</span></a><a href="#partners"><span class="en">Partners</span><span class="ar">الشركاء</span></a></div></div>
+      <div class="dd" data-g="programme"><button type="button" aria-haspopup="true" aria-expanded="false"><span class="en">Programme</span><span class="ar">البرنامج</span></button>
+        <div class="menu"><a href="#programme"><span class="en">Programme 2026</span><span class="ar">برنامج 2026</span></a><a href="#iraq-2126"><span class="en">Iraq 2126 exhibition</span><span class="ar">معرض العراق 2126</span></a><a href="#architecture"><span class="en">Architecture students' gallery</span><span class="ar">معرض طلبة العمارة</span></a><a href="#market"><span class="en">Design Market</span><span class="ar">سوق التصميم</span></a><a href="#my-page"><span class="en">My page</span><span class="ar">صفحتي</span></a></div></div>
+      <a href="#archive" data-r="archive"><span class="en">Archive</span><span class="ar">الأرشيف</span></a>
+      <div class="dd" data-g="media"><button type="button" aria-haspopup="true" aria-expanded="false"><span class="en">Media</span><span class="ar">الإعلام</span></button>
+        <div class="menu"><a href="#news"><span class="en">News</span><span class="ar">الأخبار</span></a><a href="#press"><span class="en">Press</span><span class="ar">الصحافة</span></a><a href="#photos"><span class="en">Photos</span><span class="ar">الصور</span></a><a href="#videos"><span class="en">Videos</span><span class="ar">الفيديو</span></a></div></div>
+    </nav>
+    <div class="ut">
+      <div class="ur">
+        <button type="button" class="ub" id="lang"><span class="en" lang="ar">عربي</span><span class="ar" lang="en">English</span></button>
+        <button type="button" class="ub" id="sbtn" aria-expanded="false" aria-controls="sp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="lb"><span class="en">Search</span><span class="ar">ابحث</span></span></button>
+        <a class="ub" href="#my-page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.6 13.3a4.7 4.7 0 0 1 6.7-6.6l.7.7.7-.7a4.7 4.7 0 0 1 6.7 6.6Z"/></svg><span class="lb"><span class="en">My page</span><span class="ar">صفحتي</span></span><span class="cnt" id="cnt">0</span></a>
+      </div>
+      <div class="ud"><span class="en">27 November to 4 December 2026</span><span class="ar">من 27 تشرين الثاني إلى 4 كانون الأول 2026</span></div>
+    </div>
+  </div></div>
+  <div class="sp" id="sp" hidden><div class="wrap">
+    <label for="q" class="mut"><span class="en">Search sessions, people, partners and pages</span><span class="ar">ابحث في الجلسات والأشخاص والشركاء والصفحات</span></label>
+    <input type="search" id="q" autocomplete="off">
+    <div class="sr" id="sr" role="list"></div>
+  </div></div>
+</header>
+
+<main id="view" tabindex="-1">
+  <section class="band"><div class="wrap"><h1 class="both"><span class="x-en">Baghdad Design Week 2026</span><span class="x-ar" lang="ar">أسبوع بغداد للتصميم 2026</span></h1></div></section>
+</main>
+<div class="lbx" id="lbx" hidden role="dialog" aria-modal="true" aria-label="Photo"><button type="button" id="lbx-x"><span class="en">Close</span><span class="ar">إغلاق</span></button><img alt=""></div>
+
+<canvas class="fx rule" data-fx="grid" data-rows="1" data-pal="blue" data-seed="99" aria-hidden="true"></canvas>
+<footer class="ft dk">
+  <div class="wrap">
+    <div class="g">
+      <div><img class="logo" src="assets/logos/cream/bdw.svg" alt="Baghdad Design Week"><p id="fabout"></p></div>
+      <div><h2><span class="en">Contact us</span><span class="ar">تواصل معنا</span></h2>
+        <ul><li><a href="https://www.instagram.com/baghdaddesignweeks/">Instagram @baghdaddesignweeks</a></li><li><a href="https://www.instagram.com/bayt_tasmem/">Instagram @bayt_tasmem</a></li></ul></div>
+      <div><h2><span class="en">Take part next time</span><span class="ar">شارك في النسخة القادمة</span></h2><p id="ttext2"></p>
+        <a class="fbtn" href="#take-part"><span class="en">Take part</span><span class="ar">شارك معنا</span></a></div>
+    </div>
+    <div class="fb"><div class="strip" id="strip"></div><small><span class="en">© 2026 Bayt Al-Tasmeem · Baghdad Design Week</span><span class="ar">© 2026 بيت التصميم · أسبوع بغداد للتصميم</span></small></div>
+  </div>
+</footer>
+
+<script id="data" type="application/json">{"intro": {"en": "Organised by Bayt Al-Tasmeem, Bayt Al-Jamal and Tasmem Folio, Baghdad Design Week is an eight-day platform connecting designers, independent studios, educators, creative businesses and cultural institutions. Through exhibitions, conversations, practical learning and public engagement, the week strengthens contemporary design practice and cultural exchange in Iraq.", "ar": "أسبوع بغداد للتصميم منصة تمتد ثمانية أيام، ينظّمها بيت التصميم وبيت الجمال وتصميم فوليو، تجمع المصممين والاستوديوهات المستقلة والأكاديميين والأعمال الإبداعية والمؤسسات الثقافية. ومن خلال المعارض والحوارات والتعلّم العملي والتفاعل مع الجمهور، يعزّز الأسبوع ممارسة التصميم المعاصر والتبادل الثقافي في العراق."}, "formats": [{"name": {"en": "Encounters", "ar": "لقاءات"}, "text": {"en": "Panel talks: three or four voices around one question.", "ar": "جلسات حوارية: ثلاثة أو أربعة أصوات حول سؤال واحد."}}, {"name": {"en": "Experiences", "ar": "تجارب"}, "text": {"en": "Short talks about real projects: concept, process, challenges and outcomes.", "ar": "عروض قصيرة لمشاريع حقيقية: الفكرة والعملية والتحديات والنتائج."}}, {"name": {"en": "Formations", "ar": "تكوينات"}, "text": {"en": "Hands-on workshops of three hours per session, each ending with a practical outcome.", "ar": "ورش عمل تطبيقية، ثلاث ساعات للجلسة، تنتهي كل منها بنتيجة عملية."}}, {"name": {"en": "Exhibitions", "ar": "معارض"}, "text": {"en": "Iraq 2126 all eight days; the architecture students' gallery from 1 December.", "ar": "العراق 2126 طوال الأيام الثمانية، ومعرض طلبة العمارة من 1 كانون الأول."}}, {"name": {"en": "Design Market", "ar": "سوق التصميم"}, "text": {"en": "Studios, makers and food partners, open all eight days.", "ar": "استوديوهات وصنّاع وشركاء ضيافة، مفتوح طوال الأيام الثمانية."}}], "facts": [{"k": {"en": "When", "ar": "متى"}, "v": {"en": "27 November to 4 December 2026", "ar": "من 27 تشرين الثاني إلى 4 كانون الأول 2026"}}, {"k": {"en": "Where", "ar": "أين"}, "v": {"en": "Bayt Al-Jamal, Al-Qishla, Al-Mutanabbi Street, Baghdad", "ar": "بيت الجمال، القشلة، شارع المتنبي، بغداد"}}, {"k": {"en": "Organising partners", "ar": "شركاء التنظيم"}, "v": {"en": "Bayt Al-Tasmeem · Bayt Al-Jamal · Tasmem Folio", "ar": "بيت التصميم · بيت الجمال · تصميم فوليو"}}, {"k": {"en": "Cultural partner", "ar": "الشريك الثقافي"}, "v": {"en": "Goethe-Institut", "ar": "معهد غوته"}}, {"k": {"en": "Academic partner", "ar": "الشريك الأكاديمي"}, "v": {"en": "Graphic Design Dept., University of Sulaymaniyah", "ar": "قسم التصميم الغرافيكي، جامعة السليمانية"}}], "figures": [{"n": "8", "l": {"en": "days", "ar": "أيام"}}, {"n": "4", "l": {"en": "Encounters", "ar": "لقاءات"}}, {"n": "16", "l": {"en": "Experiences", "ar": "تجربة"}}, {"n": "4", "l": {"en": "workshops", "ar": "ورش"}}, {"n": "87", "l": {"en": "posters shown", "ar": "ملصقاً معروضاً"}}, {"n": "35", "l": {"en": "partners and supporters", "ar": "شريكاً وداعماً"}}], "organisers": [{"name": {"en": "Goethe-Institut", "ar": "معهد غوته"}, "role": {"en": "Cultural partner", "ar": "الشريك الثقافي"}, "logo": {"k": "goethe", "r": 2.0927}, "text": {"en": "The cultural partner of the week. Hussam Zahim Mohammed of the Goethe-Institut spoke in the fourth Encounter, on the future of design and its economy in Iraq.", "ar": "الشريك الثقافي للأسبوع. تحدّث حسام زاحم محمد من معهد غوته في اللقاء الرابع عن مستقبل التصميم واقتصاده في العراق."}}, {"name": {"en": "Bayt Al-Jamal", "ar": "بيت الجمال"}, "role": {"en": "Organising partner · Venue", "ar": "شريك التنظيم · المكان"}, "logo": {"k": "bayt_al_jamal", "r": 1.7855}, "text": {"en": "Bayt Al-Jamal, in the historic Al-Qishla at the end of Al-Mutanabbi Street, hosted the whole week and its technical direction.", "ar": "استضاف بيت الجمال، في القشلة التاريخية عند نهاية شارع المتنبي، الأسبوع كاملاً وتولّى إدارته الفنية."}}, {"name": {"en": "Bayt Al-Tasmeem", "ar": "بيت التصميم"}, "role": {"en": "Organising partner", "ar": "شريك التنظيم"}, "logo": {"k": "bayt_al_tasmeem", "r": 2.4111}, "text": {"en": "Bayt Al-Tasmeem ran the programme, the open call and the production of the week. It brings together designers, independent studios, educators, creative businesses and cultural institutions.", "ar": "أدار بيت التصميم البرنامج والدعوة المفتوحة وإنتاج الأسبوع. ويجمع المصممين والاستوديوهات المستقلة والأكاديميين والأعمال الإبداعية والمؤسسات الثقافية."}}, {"name": {"en": "Tasmem Folio", "ar": "تصميم فوليو"}, "role": {"en": "Organising partner", "ar": "شريك التنظيم"}, "logo": {"k": "tasmem_folio", "r": 2.5709}, "text": {"en": "Tasmem Folio brought in the community of designers, and stands behind the creative field studies and Iraq's Creative Industry Index.", "ar": "جمع تصميم فوليو مجتمع المصممين، ويقف خلف الدراسات الميدانية الإبداعية ومؤشر الصناعات الإبداعية في العراق."}}], "days": [{"id": "2026-11-27", "label": {"en": "Fri 27.11", "ar": "الجمعة 27.11"}}, {"id": "2026-11-28", "label": {"en": "Sat 28.11", "ar": "السبت 28.11"}}, {"id": "2026-11-29", "label": {"en": "Sun 29.11", "ar": "الأحد 29.11"}}, {"id": "2026-11-30", "label": {"en": "Mon 30.11", "ar": "الاثنين 30.11"}}, {"id": "2026-12-01", "label": {"en": "Tue 01.12", "ar": "الثلاثاء 01.12"}}, {"id": "2026-12-02", "label": {"en": "Wed 02.12", "ar": "الأربعاء 02.12"}}, {"id": "2026-12-03", "label": {"en": "Thu 03.12", "ar": "الخميس 03.12"}}, {"id": "2026-12-04", "label": {"en": "Fri 04.12", "ar": "الجمعة 04.12"}}], "sessions": [{"id": "enc-01", "type": "enc", "title": {"en": "National Identity: What Makes Design Iraqi?", "ar": "الهوية الوطنية: ما الذي يجعل التصميم عراقياً؟"}, "theme": {"en": "Memory, heritage, the city, society and contemporary Iraqi identity: what makes design Iraqi?", "ar": "الذاكرة والتراث والمدينة والمجتمع والهوية العراقية المعاصرة: ما الذي يجعل التصميم عراقياً؟"}, "people": [{"name": {"en": "Mohammed Al-Sufi", "ar": "محمد الصوفي"}, "aff": {"en": "Workshop 33", "ar": "ورشة 33"}}, {"name": {"en": "Tuqa Rammahi", "ar": "تقى رماحي"}, "aff": {"en": "Bayt Al-Tasmeem", "ar": "بيت التصميم"}}, {"name": {"en": "Khadijah Abdulnabi", "ar": "خديجة عبدالنبي"}, "aff": {"en": "Ya Khadijah Studio", "ar": "يا خديجة ستوديو"}}], "mod": {"en": "Karrar Alnouri", "ar": "كرار النوري"}, "partner": {"name": {"en": "Workshop 33", "ar": "ورشة 33"}, "logo": null}, "hall": null, "days": [{"day": "2026-11-27", "time": {"en": "6:30 PM", "ar": "6:30 م"}, "part": null}]}, {"id": "enc-02", "type": "enc", "title": {"en": "Making Creativity: Between Education and Experience", "ar": "صناعة الإبداع: ما بين التعليم والتجربة"}, "theme": {"en": "Design learning, professional development and the move from study to practice.", "ar": "تعلّم التصميم والتطوّر المهني والانتقال من الدراسة إلى الممارسة."}, "people": [{"name": {"en": "Dr. Shirwan Khan", "ar": "د. شيروان خان"}, "aff": {"en": "Design Dept., University of Sulaymaniyah", "ar": "قسم التصميم، جامعة السليمانية"}}, {"name": {"en": "Dr. Rusal Hazim", "ar": "د. رسل حازم"}, "aff": {"en": "Independent", "ar": "مستقلة"}}, {"name": {"en": "Karrar Alnouri", "ar": "كرار النوري"}, "aff": {"en": "Bayt Al-Jamal", "ar": "بيت الجمال"}}], "mod": {"en": "Shero Behradar", "ar": "شيرو بهردار"}, "partner": {"name": {"en": "AK Studio", "ar": "إيه كي ستوديو"}, "logo": null}, "hall": null, "days": [{"day": "2026-11-28", "time": {"en": "6:00 PM", "ar": "6:00 م"}, "part": null}]}, {"id": "enc-03", "type": "enc", "title": {"en": "Human, Designer & Machine", "ar": "الإنسان، المصمم، والآلة"}, "theme": {"en": "Artificial intelligence, technology and the way creative practice is changing.", "ar": "الذكاء الاصطناعي والتقنية والتحوّل في الممارسة الإبداعية."}, "people": [{"name": {"en": "Abdulrahman Kareem", "ar": "عبدالرحمن كريم"}, "aff": {"en": "AI engineer & entrepreneur", "ar": "مهندس ذكاء اصطناعي ورائد أعمال"}}, {"name": {"en": "Hussain Khalifa", "ar": "حسين الخليفة"}, "aff": {"en": "Founder, Maharef; Creative Director, Becorp", "ar": "محارف / بيكورب"}}, {"name": {"en": "Tuqa Rammahi", "ar": "تقى رماحي"}, "aff": {"en": "Co-Founder & Director, Baghdad Design Week & Bayt Al-Tasmeem", "ar": "أسبوع بغداد للتصميم وبيت التصميم"}}], "mod": {"en": "Tuqa Rammahi", "ar": "تقى رماحي"}, "partner": null, "hall": null, "days": [{"day": "2026-12-02", "time": {"en": "8:30 PM", "ar": "8:30 م"}, "part": null}]}, {"id": "enc-04", "type": "enc", "title": {"en": "Beyond Creativity: The Future of Design and Its Economy in Iraq", "ar": "ما بعد الإبداع: مستقبل التصميم واقتصاده في العراق"}, "theme": {"en": "Creative entrepreneurship, sustainable practice and investment: the future of design as an economy in Iraq.", "ar": "ريادة الأعمال الإبداعية والممارسة المستدامة والاستثمار: مستقبل التصميم كاقتصاد في العراق."}, "people": [{"name": {"en": "Hussam Zahim Mohammed", "ar": "حسام زاحم محمد"}, "aff": {"en": "Goethe-Institut", "ar": "معهد غوته"}}, {"name": {"en": "Hussain Ali Khait", "ar": "حسين علي كحيط"}, "aff": {"en": "Tafa3ul / Tafa3ul Hub", "ar": "تفاعل هب"}}, {"name": {"en": "Tuqa Rammahi", "ar": "تقى رماحي"}, "aff": {"en": "Bayt Al-Tasmeem", "ar": "بيت التصميم"}}], "mod": {"en": "Waad Al Taai", "ar": "وعد الطائي"}, "partner": null, "hall": null, "days": [{"day": "2026-12-03", "time": {"en": "8:30 PM", "ar": "8:30 م"}, "part": null}]}, {"id": "music", "type": "music", "title": {"en": "Eastern Music Night", "ar": "أمسية موسيقية مشرقية"}, "theme": {"en": "Right after the opening Encounter, the first evening ended with Mashriqi music from the Levantine heritage, performed by Samar Zaki, Mustafa Luqman and Ali Kamar.", "ar": "بعد اللقاء الافتتاحي مباشرة، اختُتمت الأمسية الأولى بموسيقى مشرقية من التراث الشامي، أدّاها سمر زكي ومصطفى لقمان وعلي كمر."}, "people": null, "mod": null, "partner": null, "hall": null, "days": [{"day": "2026-11-27", "time": {"en": "7:30 PM", "ar": "7:30 م"}, "part": null}]}, {"id": "exp-01", "type": "exp", "title": {"en": "The Making of a Self-Taught Artist", "ar": "التكوين الذاتي للفنان"}, "theme": null, "people": [{"name": {"en": "Bawar Abdalmajeed", "ar": "باور عبدالمجيد"}, "aff": {"en": "Ballu Agency", "ar": "بالو"}}], "mod": null, "partner": {"name": {"en": "Ballu Agency", "ar": "بالو"}, "logo": null}, "hall": null, "days": [{"day": "2026-11-28", "time": {"en": "8:30 PM", "ar": "8:30 م"}, "part": null}]}, {"id": "exp-02", "type": "exp", "title": {"en": "Creative Spaces", "ar": "الفضاءات الإبداعية"}, "theme": null, "people": [{"name": {"en": "Shero Behradar", "ar": "شيرو بهردار"}, "aff": {"en": "Paia Studio", "ar": "بايا ستوديو"}}], "mod": null, "partner": null, "hall": null, "days": [{"day": "2026-11-28", "time": {"en": "9:00 PM", "ar": "9:00 م"}, "part": null}]}, {"id": "exp-03", "type": "exp", "title": {"en": "Creativity Inside the Box: PR Boxes & Influencer Marketing", "ar": "إبداع داخل الصندوق: التسويق بصناديق المؤثرين"}, "theme": null, "people": [{"name": {"en": "Jaafar Alsaadi", "ar": "جعفر السعدي"}, "aff": {"en": "XO", "ar": "إكس أو"}}], "mod": null, "partner": null, "hall": null, "days": [{"day": "2026-11-30", "time": {"en": "6:00 PM", "ar": "6:00 م"}, "part": null}]}, {"id": "exp-04", "type": "exp", "title": {"en": "The Journey of Building a Creative Studio", "ar": "رحلة تأسيس إستوديو إبداعي"}, "theme": null, "people": [{"name": {"en": "Taha Ahmed", "ar": "طه أحمد"}, "aff": {"en": "Kashida Studio", "ar": "كشيدة ستوديو"}}], "mod": null, "partner": null, "hall": null, "days": [{"day": "2026-11-30", "time": {"en": "6:30 PM", "ar": "6:30 م"}, "part": null}]}, {"id": "exp-05", "type": "exp", "title": {"en": "How I Adapted to the Unpredictable Market", "ar": "كيف تكيّفت مع السوق غير المتوقع"}, "theme": null, "people": [{"name": {"en": "Zaid Alaa", "ar": "زيد علاء"}, "aff": {"en": "Rhythm Studio", "ar": "ريذم ستوديو"}}], "mod": null, "partner": {"name": {"en": "Rhythm Studio", "ar": "ريذم ستوديو"}, "logo": null}, "hall": null, "days": [{"day": "2026-11-30", "time": {"en": "7:00 PM", "ar": "7:00 م"}, "part": null}]}, {"id": "exp-06", "type": "exp", "title": {"en": "Capitres: From Identity to Brand", "ar": "كابترس: من الهوية للمشروع"}, "theme": null, "people": [{"name": {"en": "Durgham Kokz", "ar": "ضرغام كوكز"}, "aff": {"en": "Capitres", "ar": "كابترس"}}], "mod": null, "partner": {"name": {"en": "Capitres", "ar": "كابترس"}, "logo": null}, "hall": null, "days": [{"day": "2026-11-30", "time": {"en": "7:30 PM", "ar": "7:30 م"}, "part": null}]}, {"id": "exp-07", "type": "exp", "title": {"en": "Indicators of the Language of Interior Space", "ar": "مؤشرات لغة الفضاء الداخلي"}, "theme": {"en": "After the talk, 4 student groups from the Department of Architecture, University of Baghdad, showcased their work.", "ar": "بعد العرض، قدّمت 4 مجموعات من طلبة قسم هندسة العمارة في جامعة بغداد أعمالها."}, "people": [{"name": {"en": "Dr. Rand Hazim Agha", "ar": "د. رند حازم آغا"}, "aff": {"en": "Dept. of Architecture, University of Baghdad", "ar": "قسم هندسة العمارة، جامعة بغداد"}}], "mod": null, "partner": null, "hall": null, "days": [{"day": "2026-12-01", "time": null, "part": null}]}, {"id": "exp-08", "type": "exp", "title": {"en": "Cuneiform Writing for Designers", "ar": "الكتابة المسمارية للمصممين"}, "theme": null, "people": [{"name": {"en": "Yassin Mohammed", "ar": "ياسين محمد"}, "aff": {"en": "Sipar Workshop for Arts & Heritage", "ar": "ورشة سيبار للفنون والتراث"}}], "mod": null, "partner": {"name": {"en": "Sipar Workshop for Arts & Heritage", "ar": "ورشة سيبار للفنون والتراث"}, "logo": null}, "hall": null, "days": [{"day": "2026-12-02", "time": {"en": "6:00 PM", "ar": "6:00 م"}, "part": null}]}, {"id": "exp-09", "type": "exp", "title": {"en": "Inclusive Design", "ar": "التصميم الشامل"}, "theme": null, "people": [{"name": {"en": "Mays Sahib", "ar": "ميس صاحب"}, "aff": {"en": "SELA", "ar": "صلة"}}], "mod": null, "partner": {"name": {"en": "SELA", "ar": "صلة"}, "logo": null}, "hall": null, "days": [{"day": "2026-12-02", "time": {"en": "6:30 PM", "ar": "6:30 م"}, "part": null}]}, {"id": "exp-10", "type": "exp", "title": {"en": "Hala Product Journey", "ar": "رحلة مشروع هلا"}, "theme": null, "people": [{"name": {"en": "Montadhar Abduljabbar (Mont)", "ar": "منتظر عبدالجبار"}, "aff": {"en": "Becorp", "ar": "بيكورب"}}], "mod": null, "partner": null, "hall": null, "days": [{"day": "2026-12-02", "time": {"en": "7:00 PM", "ar": "7:00 م"}, "part": null}]}, {"id": "exp-11", "type": "exp", "title": {"en": "Designing for Impact", "ar": "التصميم وصناعة الأثر"}, "theme": null, "people": [{"name": {"en": "Thabet Saeed", "ar": "ثابت سعيد"}, "aff": {"en": "ThabeT®", "ar": "ثابت"}}], "mod": null, "partner": {"name": {"en": "ThabeT", "ar": "ثابت"}, "logo": null}, "hall": null, "days": [{"day": "2026-12-02", "time": {"en": "7:30 PM", "ar": "7:30 م"}, "part": null}]}, {"id": "exp-12", "type": "exp", "title": {"en": "Heritage Design: reviving the memory of Amarah’s cafés", "ar": "تصميم الإرث: استعادة فنية لذاكرة مقاهي مدينة العمارة"}, "theme": null, "people": [{"name": {"en": "Mujtaba Hasan", "ar": "مجتبى حسن"}, "aff": {"en": "Salt Brand Development Firm", "ar": "سولت لتطوير العلامات"}}], "mod": null, "partner": {"name": {"en": "Salt Brand Development Firm", "ar": "سولت لتطوير العلامات"}, "logo": null}, "hall": null, "days": [{"day": "2026-12-02", "time": {"en": "8:00 PM", "ar": "8:00 م"}, "part": null}]}, {"id": "exp-13", "type": "exp", "title": {"en": "How to Design Between Worlds: 10 Years. 10 Lessons.", "ar": "كيف تصمم بين العوالم: 10 سنوات. 10 دروس."}, "theme": null, "people": [{"name": {"en": "Khadijah Abdulnabi", "ar": "خديجة عبدالنبي"}, "aff": {"en": "Ya Khadijah Creative Studio", "ar": "يا خديجة ستوديو"}}], "mod": null, "partner": null, "hall": null, "days": [{"day": "2026-12-03", "time": {"en": "6:00 PM", "ar": "6:00 م"}, "part": null}]}, {"id": "exp-14", "type": "exp", "title": {"en": "Between Creativity & Reality", "ar": "الحفاظ على هويتنا الإبداعية وسط متطلبات العمل التجاري"}, "theme": null, "people": [{"name": {"en": "Ali Rida Khait", "ar": "علي رضا كحيط"}, "aff": {"en": "Tafa3ul / Tafa3ul Hub", "ar": "تفاعل / تفاعل هب"}}], "mod": null, "partner": null, "hall": null, "days": [{"day": "2026-12-03", "time": {"en": "6:30 PM", "ar": "6:30 م"}, "part": null}]}, {"id": "exp-15", "type": "exp", "title": {"en": "Global Tool to a Local Community", "ar": "أداة عالمية لمجتمع محلي"}, "theme": null, "people": [{"name": {"en": "Rafal Al Zubaidi", "ar": "رفل الزبيدي"}, "aff": {"en": "Friends of Figma Baghdad", "ar": "أصدقاء فيغما بغداد"}}], "mod": null, "partner": {"name": {"en": "Friends of Figma Baghdad", "ar": "أصدقاء فيغما بغداد"}, "logo": null}, "hall": null, "days": [{"day": "2026-12-03", "time": {"en": "7:00 PM", "ar": "7:00 م"}, "part": null}]}, {"id": "exp-16", "type": "exp", "title": {"en": "Building Worlds in 3D: My Journey and Creative Process", "ar": "من الخيال إلى المشهد: رحلتي في الفن ثلاثي الأبعاد"}, "theme": null, "people": [{"name": {"en": "Ali Mohammed", "ar": "علي محمد"}, "aff": {"en": "Deviant.Phi", "ar": "ديفيانت في"}}], "mod": null, "partner": {"name": {"en": "Deviant.Phi", "ar": "ديفيانت في"}, "logo": null}, "hall": null, "days": [{"day": "2026-12-03", "time": {"en": "7:30 PM", "ar": "7:30 م"}, "part": null}]}, {"id": "frm-01", "type": "frm", "title": {"en": "Arabic Calligraphy in the Digital Age", "ar": "الخط العربي في العصر الرقمي"}, "theme": {"en": "Taking Arabic calligraphy from the pen to digital tools.", "ar": "نقل الخط العربي من القلم إلى الأدوات الرقمية."}, "people": [{"name": {"en": "Abbas Fadhil", "ar": "عباس فاضل"}, "aff": {"en": "Tomar Cell", "ar": "خلية طومار"}}], "mod": null, "partner": null, "hall": {"en": "Small hall", "ar": "القاعة الصغيرة"}, "days": [{"day": "2026-11-30", "time": {"en": "7:30 PM", "ar": "7:30 م"}, "part": null}]}, {"id": "frm-02", "type": "frm", "title": {"en": "Making Sumerian Seals", "ar": "صناعة الأختام السومرية"}, "theme": {"en": "Making seals inspired by Sumerian cylinder seals, by hand.", "ar": "صناعة أختام مستوحاة من الأختام الأسطوانية السومرية، باليد."}, "people": [{"name": {"en": "Yassin Mohammed", "ar": "ياسين محمد"}, "aff": {"en": "Sipar Workshop for Arts & Heritage", "ar": "ورشة سيبار للفنون والتراث"}}], "mod": null, "partner": {"name": {"en": "Sipar Workshop for Arts & Heritage", "ar": "ورشة سيبار للفنون والتراث"}, "logo": null}, "hall": {"en": "Large hall", "ar": "القاعة الكبيرة"}, "days": [{"day": "2026-11-30", "time": {"en": "7:30 PM", "ar": "7:30 م"}, "part": null}]}, {"id": "frm-03", "type": "frm", "title": {"en": "Arabic Logo Design", "ar": "تصميم الشعارات العربية"}, "theme": {"en": "Three evenings on designing logos with Arabic letterforms.", "ar": "ثلاث أمسيات في تصميم الشعارات بالحرف العربي."}, "people": [{"name": {"en": "Hussain Khalifa", "ar": "حسين خليفة"}, "aff": {"en": "Maharef Platform", "ar": "منصة محارف"}}], "mod": null, "partner": null, "hall": {"en": "Large hall", "ar": "القاعة الكبيرة"}, "days": [{"day": "2026-12-01", "time": {"en": "7:30 PM", "ar": "7:30 م"}, "part": {"en": "Day 1 of 3", "ar": "اليوم 1 من 3"}}, {"day": "2026-12-02", "time": {"en": "7:30 PM", "ar": "7:30 م"}, "part": {"en": "Day 2 of 3", "ar": "اليوم 2 من 3"}}, {"day": "2026-12-03", "time": {"en": "7:30 PM", "ar": "7:30 م"}, "part": {"en": "Day 3 of 3", "ar": "اليوم 3 من 3"}}]}, {"id": "frm-04", "type": "frm", "title": {"en": "Street-Inspired Poster Design", "ar": "تصميم الملصقات من الشارع"}, "theme": {"en": "Designing posters from the type, signs and images of the street.", "ar": "تصميم الملصقات من حروف الشارع ولافتاته وصوره."}, "people": [{"name": {"en": "Taha Ahmed", "ar": "طه أحمد"}, "aff": {"en": "Kashida Studio", "ar": "كشيدة ستوديو"}}], "mod": null, "partner": null, "hall": {"en": "Small hall", "ar": "القاعة الصغيرة"}, "days": [{"day": "2026-12-04", "time": {"en": "5:00 PM", "ar": "5:00 م"}, "part": null}]}, {"id": "arch-opening", "type": "open", "title": {"en": "The architecture students' gallery opens", "ar": "افتتاح معرض طلبة العمارة"}, "theme": {"en": "Works by 17 fourth-year students, Department of Architecture, University of Baghdad.", "ar": "أعمال 17 طالباً وطالبة من المرحلة الرابعة، قسم هندسة العمارة، جامعة بغداد."}, "people": null, "mod": null, "partner": null, "hall": null, "days": [{"day": "2026-12-01", "time": null, "part": null}]}], "order": [["2026-11-27", "enc-01"], ["2026-11-27", "music"], ["2026-11-28", "enc-02"], ["2026-11-28", "exp-01"], ["2026-11-28", "exp-02"], ["2026-11-30", "exp-03"], ["2026-11-30", "exp-04"], ["2026-11-30", "exp-05"], ["2026-11-30", "exp-06"], ["2026-11-30", "frm-01"], ["2026-11-30", "frm-02"], ["2026-12-01", "arch-opening"], ["2026-12-01", "exp-07"], ["2026-12-01", "frm-03"], ["2026-12-02", "exp-08"], ["2026-12-02", "exp-09"], ["2026-12-02", "exp-10"], ["2026-12-02", "exp-11"], ["2026-12-02", "frm-03"], ["2026-12-02", "exp-12"], ["2026-12-02", "enc-03"], ["2026-12-03", "exp-13"], ["2026-12-03", "exp-14"], ["2026-12-03", "exp-15"], ["2026-12-03", "exp-16"], ["2026-12-03", "frm-03"], ["2026-12-03", "enc-04"], ["2026-12-04", "frm-04"]], "venue": {"name": {"en": "Bayt Al-Jamal", "ar": "بيت الجمال"}, "place": {"en": "Bayt Al-Jamal, Al-Qishla, Al-Mutanabbi Street, Baghdad", "ar": "بيت الجمال، القشلة، شارع المتنبي، بغداد"}, "osm": "https://www.openstreetmap.org/search?query=Al-Qishla%2C%20Baghdad"}, "edition": {"title": {"en": "Baghdad Design Week 2026", "ar": "أسبوع بغداد للتصميم 2026"}, "text": {"en": "Eight days of design in Baghdad: four Encounters, sixteen Experiences, four workshops, the Iraq 2126 poster exhibition, an architecture students' gallery and a Design Market, at Bayt Al-Jamal on Al-Mutanabbi Street.", "ar": "ثمانية أيام من التصميم في بغداد: أربعة لقاءات، وست عشرة تجربة، وأربع ورش، ومعرض العراق 2126 للملصقات، ومعرض لطلبة العمارة، وسوق للتصميم، في بيت الجمال على شارع المتنبي."}}, "media": {"news": [], "press": [], "photos": [], "videos": []}, "letter": null, "iraq2126": {"text": {"en": "The Iraq 2126 open call invited designers to imagine Iraq one hundred years from now. 147 posters were submitted, and a jury of nine selected 87 for the exhibition, which stayed open all eight days.", "ar": "دعت مسابقة العراق 2126 المصممين إلى تخيّل العراق بعد مئة عام. قُدّم 147 ملصقاً، واختارت لجنة تحكيم من تسعة أعضاء 87 ملصقاً للمعرض الذي بقي مفتوحاً طوال الأيام الثمانية."}, "jury_text": {"en": "Each poster was scored by the nine members of the jury. The posters were judged anonymously: the jury saw no names, cities or other details about the designers.", "ar": "قيّم أعضاء لجنة التحكيم التسعة كل ملصق. قُيّمت الملصقات دون الكشف عن هوية أصحابها: لم تطّلع لجنة التحكيم على الأسماء أو المدن أو أي معلومات عن المصممين."}, "jury": [{"name": {"en": "Hussain Khalifa", "ar": "حسين خليفة"}, "aff": {"en": "Founder, Maharef", "ar": "مؤسس منصة محارف"}}, {"name": {"en": "Raqi Najm Al-Din", "ar": "راقي نجم الدين"}, "aff": {"en": "College of Fine Arts, University of Baghdad", "ar": "كلية الفنون الجميلة، جامعة بغداد"}}, {"name": {"en": "Tuqa Rammahi", "ar": "تقى رماحي"}, "aff": {"en": "Baghdad Design Week", "ar": "أسبوع بغداد للتصميم"}}, {"name": {"en": "Homan", "ar": "هومان"}, "aff": {"en": "Yellow Studio", "ar": "يلو ستوديو"}}, {"name": {"en": "Dr. Shirwan Khan", "ar": "شيروان خان"}, "aff": {"en": "Design Dept., University of Sulaymaniyah", "ar": "قسم التصميم، جامعة السليمانية"}}, {"name": {"en": "Taha Ahmed", "ar": "طه أحمد"}, "aff": {"en": "Kashida Studio", "ar": "كشيدة ستوديو"}}, {"name": {"en": "Khadijah Abdulnabi", "ar": "خديجة عبدالنبي"}, "aff": {"en": "Ya Khadijah Studio", "ar": "يا خديجة ستوديو"}}, {"name": {"en": "Karrar Alnouri", "ar": "كرار النوري"}, "aff": {"en": "Bayt Al-Jamal", "ar": "بيت الجمال"}}, {"name": {"en": "Abduljalil Mutashar", "ar": "عبدالجليل مطشر"}, "aff": {"en": "Iraqi Artists Syndicate", "ar": "نقابة الفنانين العراقيين"}}], "posters": [{"src": "assets/posters/abdullah-arkan-hardan.jpg", "name": {"en": "Abdullah Arkan Hardan", "ar": "عبدالله اركان حردات"}}, {"src": "assets/posters/abdulsatar-mohammad-abdullah.jpg", "name": {"en": "Abdulsatar Mohammad Abdullah", "ar": "عبدالستار محمد عبدالله"}}, {"src": "assets/posters/ahmed-akbar.jpg", "name": {"en": "Ahmed Akbar", "ar": "أحمد أكبر"}}, {"src": "assets/posters/doha-mahmood-farhan.jpg", "name": {"en": "Doha Mahmood Farhan", "ar": "ضحى محمود فرحان"}}, {"src": "assets/posters/dylan-kazhaw-mohammed-ramzi.jpg", "name": {"en": "Dylan Kazhaw Mohammed Ramzi", "ar": "دیلان کاژاو محەمەدڕەمزی"}}, {"src": "assets/posters/poshin-peshraw.jpg", "name": {"en": "Poshin Peshraw", "ar": "بوشين بيشرو"}}, {"src": "assets/posters/raghad-bashar.jpg", "name": {"en": "Raghad Bashar", "ar": "رغد بشار"}}, {"src": "assets/posters/renwa-sardar-mahmood.jpg", "name": {"en": "Renwa Sardar Mahmood", "ar": "رينوا سردار محمود"}}, {"src": "assets/posters/safaa-salah-abbas.jpg", "name": {"en": "Safaa Salah Abbas", "ar": "صفاء صلاح عباس"}}, {"src": "assets/posters/sura-adnan.jpg", "name": {"en": "Sura Adnan", "ar": "سرى عدنان"}}], "designers": [{"en": "Abbas Amer Sajid", "ar": "عباس عامر ساجد"}, {"en": "Abdullah Aied", "ar": "عبدالله عايد"}, {"en": "Abdullah Arkan Hardan", "ar": "عبدالله اركان حردات"}, {"en": "Abdullah Noori Talib", "ar": "عبدالله نوري طالب"}, {"en": "Abdullah Saad Al-Mamouri", "ar": "عبدالله سعد المعموري"}, {"en": "Abdullah Sarmad Sami", "ar": "عبدالله سرمد سامي"}, {"en": "Abdulrazzaq Hazim Salem", "ar": "عبد الرزاق حازم سالم"}, {"en": "Abdulsatar Mohammad Abdullah", "ar": "عبدالستار محمد عبدالله"}, {"en": "Adel Salam Adel", "ar": "عادل سلام عادل"}, {"en": "Agnieszka Adam", "ar": "أنييشكا آدم"}, {"en": "Ahmed Akbar", "ar": "أحمد أكبر"}, {"en": "Ahmed Habib", "ar": "أحمد حبيب"}, {"en": "Ahmed Hassan", "ar": "أحمد حسن"}, {"en": "Ahmed Hassan Adai", "ar": "احمد حسن عداي"}, {"en": "Ardawan Bijan Aladdin", "ar": "أردوان بيجان علاء الدين"}, {"en": "Asia Hamid Muhammad", "ar": "آسيا حامد محمد"}, {"en": "Asmaa Muhi Hussein", "ar": "آسماء محي حسين"}, {"en": "Avi Bizhar Taha Khalil", "ar": "آفي بيزار طه خليل"}, {"en": "Ayman M. Abdullah", "ar": "أيمن محمد عبدالله"}, {"en": "Ayman M. Abdullah", "ar": "أيمن محمد عبدالله"}, {"en": "Dania Mazin Khalil", "ar": "دانية مازن خليل"}, {"en": "Danya Yaseen Hasan", "ar": "دانية ياسين حسن"}, {"en": "Doha Mahmood Farhan", "ar": "ضحى محمود فرحان"}, {"en": "Dylan Kazhaw Mohammed Ramzi", "ar": "دیلان کاژاو محەمەدڕەمزی"}, {"en": "Emily Shih", "ar": "إيميلي شيه"}, {"en": "Farah Akram Hasan Zaitoun", "ar": "فرح أكرم حسن زيتون"}, {"en": "Fatimah Hindi", "ar": "فاطمة هندي"}, {"en": "#FFFF00", "ar": "#FFFF00"}, {"en": "Habary Ibrahim", "ar": "حباري ابراهيم"}, {"en": "Hadar Sarbast Hassan", "ar": "هدار سربست حسن"}, {"en": "Haqqi Ismail Salman", "ar": "حقي اسماعيل سلمان"}, {"en": "Humam Ahmed Hussein", "ar": "همام احمد حسين"}, {"en": "Hussein Ali Abd Ali Al-Shamary", "ar": "حسين علي عبد علي الشمري"}, {"en": "Hussein Ali Jasim", "ar": "حسين علي جاسم"}, {"en": "Huthyfa Abdul Zahra", "ar": "حذيفة عبدالزهرة"}, {"en": "Jaffar Essam Nasser", "ar": "جعفر عصام ناصر"}, {"en": "Larin Alan Raouf", "ar": "لارين آلان رؤوف"}, {"en": "Liya Hardi Jawhar", "ar": "ليا هردي جوهر"}, {"en": "Maath Nizar", "ar": "معاذ نزار"}, {"en": "Maha Abdulkareem Niaz", "ar": "مهى عبدالكريم نياز"}, {"en": "Majd Haitham Saeed", "ar": "مجد هيثم سعيد"}, {"en": "Majed Abdulhussein Kati Al-Majedy", "ar": "ماجد عبد الحسين كاطع الماجدي"}, {"en": "Mariam Mounir Faraj", "ar": "مريم منير فرج"}, {"en": "Mohammad H. Atiyat (Moha)", "ar": "محمد العطيات (موها)"}, {"en": "Mohammed Abdullah", "ar": "محمد عبدالله"}, {"en": "Mohammed Ali Maytham", "ar": "محمد علي ميثم"}, {"en": "Mohammed Hassan Hussein", "ar": "محمد حسن حسين"}, {"en": "Mohammed Luay Al-Qaisi", "ar": "محمد لؤي القيسي"}, {"en": "Mohammed Taha Abbas", "ar": "محمد طه عباس"}, {"en": "Muna Kareem Muhyi Al-Din", "ar": "منی کریم محى الدين"}, {"en": "Mustafa Maher Abdulsattar", "ar": "مصطفى ماهر عبد الستار"}, {"en": "Mustafa Muayad", "ar": "مصطفى مؤيد"}, {"en": "Narjis Abdulameer", "ar": "نرجس عبد الأمير"}, {"en": "Naz Jamal Jalal", "ar": "ناز جمال جلال"}, {"en": "Niya Bakhtyar Hassan Hassan", "ar": "نيا بختيار حسن حسن"}, {"en": "Noor Alhuda Taher", "ar": "نورالهدى طاهر"}, {"en": "Noor Alhuda Taher", "ar": "نورالهدى طاهر"}, {"en": "Osama Hashem Mahmood", "ar": "أسامة هاشم محمود"}, {"en": "Poshin Peshraw", "ar": "بوشين بيشرو"}, {"en": "Raghad Bashar", "ar": "رغد بشار"}, {"en": "Raghad Nsaif Jasim", "ar": "رغد نصيف جاسم"}, {"en": "Renwa Sardar Mahmood", "ar": "رينوا سردار محمود"}, {"en": "Renwa Sardar Mahmood", "ar": "رينوا سردار محمود"}, {"en": "Renwa Sardar Mahmood", "ar": "رينوا سردار محمود"}, {"en": "Safaa Salah Abbas", "ar": "صفاء صلاح عباس"}, {"en": "Shad Mohamed Nadir", "ar": "شاد محمد نادر"}, {"en": "Sura Adnan", "ar": "سرى عدنان"}, {"en": "Thanaa Abdulbasit Saaran", "ar": "ثناء عبدالباسط سعران"}, {"en": "Wenlong Zhang", "ar": "وينلونغ تشانغ"}, {"en": "Wisam Ali", "ar": "وسام علي"}]}, "arch": {"text": {"en": "A second gallery opened on 1 December: works by 17 fourth-year students of the Department of Architecture, College of Engineering, University of Baghdad, supervised by Dr. Rand Hazim Agha. On the opening day, after her Experiences talk, four student groups presented their projects.", "ar": "افتُتح معرض ثانٍ في 1 كانون الأول: أعمال 17 طالباً وطالبة من المرحلة الرابعة في قسم هندسة العمارة، كلية الهندسة، جامعة بغداد، بإشراف د. رند حازم آغا. وفي يوم الافتتاح، وبعد عرضها في التجارب، قدّمت أربع مجموعات من الطلبة مشاريعها."}, "students": [{"en": "Sarmad Ahmed Issa Jawad", "ar": "سرمد أحمد عيسى جواد"}, {"en": "Yasser Laith Abbas Abdulkadhim", "ar": "ياسر ليث عباس عبد الكاظم"}, {"en": "Rafal Luay Hadi Mahmood", "ar": "رفل لؤي هادي محمود"}, {"en": "Abbas Shihab Ahmed Farhan", "ar": "عباس شهاب أحمد فرحان"}, {"en": "Hasanain Mohammed Sadiq Mohammed", "ar": "حسنين محمد صادق محمد"}, {"en": "Zain Ghaith Hikmat Tobia", "ar": "زين غيث حكمت طوبيا"}, {"en": "Ali Salman Kraiz Kareem", "ar": "علي سلمان كريز كريم"}, {"en": "Hamza Jasim Jarallah Marhaj", "ar": "حمزة جاسم جار الله مرهج"}, {"en": "Hawraa Alaa Jaafar Tuama", "ar": "حوراء علاء جعفر طعمة"}, {"en": "Arjuwan Ziad Tariq Abbas", "ar": "أرجوان زياد طارق عباس"}, {"en": "Umaima Qasim Mohammed Abbas", "ar": "أميمة قاسم محمد عباس"}, {"en": "Mina Hassan Abd Ahmed", "ar": "مينا حسن عبد أحمد"}, {"en": "Hala Amer Mahmood Yousif", "ar": "هالة عامر محمود يوسف"}, {"en": "Hassan Wisam Abdulmohsin Abdulrazzaq", "ar": "حسن وسام عبد المحسن عبد الرزاق"}, {"en": "Ali Wisam Kati Abdullah", "ar": "علي وسام كاطع عبد الله"}, {"en": "Lana Arslan Mohammed Ridha", "ar": "لانه أرسلان محمد رضا"}, {"en": "Abbas Abdulhassan Kadhim Taraz", "ar": "عباس عبد الحسن كاظم طراز"}]}, "market": {"text": {"en": "Open all eight days, the Design Market gave studios, makers and food partners a place to meet the week's visitors. The booths were designed by Zaid Alaa (Rhythm Studio) from a concept by Mohammad H. Atiyat.", "ar": "فتح سوق التصميم أبوابه طوال الأيام الثمانية، فكان مساحة تلتقي فيها الاستوديوهات والصنّاع وشركاء الضيافة بزوّار الأسبوع. صمّم زيد علاء (ريذم ستوديو) الأكشاك بفكرة من محمد العطيات."}, "items": [{"name": {"en": "Capitres", "ar": "كابترس"}, "cat": {"en": "Design products", "ar": "منتجات تصميم"}}, {"name": {"en": "Sipar", "ar": "سيبار"}, "cat": {"en": "Design products", "ar": "منتجات تصميم"}}, {"name": {"en": "Manaf Restaurant", "ar": "مطعم مناف"}, "cat": {"en": "Food & hospitality", "ar": "الضيافة والطعام"}}, {"name": {"en": "Hanout", "ar": "حانوت"}, "cat": {"en": "Design products", "ar": "منتجات تصميم"}}, {"name": {"en": "Paia Studio", "ar": "بايا ستوديو"}, "cat": {"en": "Design products", "ar": "منتجات تصميم"}}, {"name": {"en": "Qaf Lab", "ar": "قاف لاب"}, "cat": {"en": "3D products", "ar": "منتجات ثلاثية الأبعاد"}}, {"name": {"en": "BDW registration & merchandise booth", "ar": "بوث التسجيل والمنتجات"}, "cat": {"en": "Event booth", "ar": "جناح الأسبوع"}}, {"name": {"en": "University of Sulaymaniyah, Graphic Design Dept.", "ar": "جامعة السليمانية، قسم التصميم الغرافيكي"}, "cat": {"en": "Academic", "ar": "أكاديمي"}}, {"name": {"en": "Dar Jamal", "ar": "دار جمال"}, "cat": {"en": "Design products", "ar": "منتجات تصميم"}}, {"name": {"en": "YAS Cafe", "ar": "ياس كافيه"}, "cat": {"en": "Food & hospitality", "ar": "الضيافة والطعام"}}]}, "sul": {"en": "The Graphic Design Department of the University of Sulaymaniyah joined as the week's official academic partner. Staff spoke and moderated in the Encounters and Experiences and sat on the Iraq 2126 jury, students showed their posters in the exhibition, and the department had its own stand in the Design Market.", "ar": "انضمّ قسم التصميم الغرافيكي في جامعة السليمانية شريكاً أكاديمياً رسمياً للأسبوع. تحدّث أساتذته وأداروا جلسات في اللقاءات والتجارب وشاركوا في لجنة تحكيم العراق 2126، وعرض طلبته ملصقاتهم في المعرض، وكان للقسم جناحه الخاص في سوق التصميم."}, "partners": {"text": {"en": "Baghdad Design Week 2026 was made possible by 35 partners and supporters: the organisers and the venue, universities, studios, the session partners whose logos stood beside their talks, hospitality, transport, print, technology and media.", "ar": "أصبح أسبوع بغداد للتصميم 2026 ممكناً بفضل 35 شريكاً وداعماً: المنظّمون والمكان، والجامعات، والاستوديوهات، وشركاء الجلسات الذين ظهرت شعاراتهم إلى جانب جلساتهم، والضيافة والنقل والطباعة والتقنية والإعلام."}, "tiers": [{"name": {"en": "Organising partners", "ar": "شركاء التنظيم"}, "items": [{"name": {"en": "Bayt Al-Tasmeem", "ar": "بيت التصميم"}, "logo": {"k": "bayt_al_tasmeem", "r": 2.4111}}, {"name": {"en": "Bayt Al-Jamal", "ar": "بيت الجمال"}, "logo": {"k": "bayt_al_jamal", "r": 1.7855}}, {"name": {"en": "Tasmem Folio", "ar": "تصميم فوليو"}, "logo": {"k": "tasmem_folio", "r": 2.5709}}]}, {"name": {"en": "Cultural partner", "ar": "الشريك الثقافي"}, "items": [{"name": {"en": "Goethe-Institut", "ar": "معهد غوته"}, "logo": {"k": "goethe", "r": 2.0927}}]}, {"name": {"en": "Academic partner", "ar": "الشريك الأكاديمي"}, "items": [{"name": {"en": "Graphic Design Dept., University of Sulaymaniyah", "ar": "قسم التصميم الغرافيكي، جامعة السليمانية"}, "logo": null}]}, {"name": {"en": "Creative supporters", "ar": "الداعمون الإبداعيون"}, "items": [{"name": {"en": "Rmahi Studio", "ar": "رماحي ستوديو"}, "logo": {"k": "rmahi_studio", "r": 2.0922}}, {"name": {"en": "Tafa3ul", "ar": "تفاعل"}, "logo": {"k": "tafa3ul", "r": 7.8748}}, {"name": {"en": "Moha Brand Lab", "ar": "موها براند لاب"}, "logo": {"k": "moha_brand_lab", "r": 2.1168}}, {"name": {"en": "YellowHub", "ar": "يلو هب"}, "logo": {"k": "yellowhub", "r": 6.1551}}, {"name": {"en": "Kashida Studio", "ar": "كشيدة ستوديو"}, "logo": {"k": "kashida", "r": 1.4333}}, {"name": {"en": "Tafa3ul Hub", "ar": "تفاعل هب"}, "logo": {"k": "tafa3ul_hub", "r": 4.107}}, {"name": {"en": "Deviant.Phi", "ar": "ديفيانت في"}, "logo": null}, {"name": {"en": "Becorp", "ar": "بيكورب"}, "logo": {"k": "becorp", "r": 1.0855}}, {"name": {"en": "Paia Studio", "ar": "بايا ستوديو"}, "logo": {"k": "paia_studio", "r": 1.8529}}, {"name": {"en": "Ya Khadijah Creative Studio", "ar": "يا خديجة ستوديو"}, "logo": {"k": "ya_khadijah", "r": 1.7928}}, {"name": {"en": "Maharef Platform", "ar": "منصة محارف"}, "logo": {"k": "maharef", "r": 1.9343}}]}, {"name": {"en": "Universities", "ar": "الجامعات"}, "items": [{"name": {"en": "Dept. of Architecture, University of Baghdad", "ar": "قسم هندسة العمارة، جامعة بغداد"}, "logo": null}, {"name": {"en": "College of Fine Arts, University of Baghdad", "ar": "كلية الفنون الجميلة، جامعة بغداد"}, "logo": null}]}, {"name": {"en": "Session partners", "ar": "شركاء الجلسات"}, "items": [{"name": {"en": "Friends of Figma Baghdad", "ar": "أصدقاء فيغما بغداد"}, "logo": null}, {"name": {"en": "Salt Brand Development Firm", "ar": "سولت لتطوير العلامات"}, "logo": null}, {"name": {"en": "ThabeT", "ar": "ثابت"}, "logo": null}, {"name": {"en": "SELA", "ar": "صلة"}, "logo": null}, {"name": {"en": "Sipar Workshop for Arts & Heritage", "ar": "ورشة سيبار للفنون والتراث"}, "logo": null}, {"name": {"en": "Capitres", "ar": "كابترس"}, "logo": null}, {"name": {"en": "Rhythm Studio", "ar": "ريذم ستوديو"}, "logo": null}, {"name": {"en": "Ballu Agency", "ar": "بالو"}, "logo": null}, {"name": {"en": "AK Studio", "ar": "إيه كي ستوديو"}, "logo": null}, {"name": {"en": "Workshop 33", "ar": "ورشة 33"}, "logo": null}]}, {"name": {"en": "Hospitality", "ar": "الضيافة"}, "items": [{"name": {"en": "YAS Cafe", "ar": "ياس كافيه"}, "logo": {"k": "yas_cafe", "r": 0.7833}}, {"name": {"en": "Manaf Restaurant", "ar": "مطعم مناف"}, "logo": {"k": "manaf", "r": 1.6633}}]}, {"name": {"en": "Transport", "ar": "النقل"}, "items": [{"name": {"en": "OBR", "ar": "أو بي آر"}, "logo": {"k": "obr", "r": 2.1321}}]}, {"name": {"en": "Print", "ar": "الطباعة"}, "items": [{"name": {"en": "Dar Jamal", "ar": "دار جمال"}, "logo": {"k": "dar_jamal", "r": 1.3256}}, {"name": {"en": "MAVI GOZ Printing Agency", "ar": "مافي كوز للطباعة"}, "logo": {"k": "mavi_goz", "r": 3.1776}}]}, {"name": {"en": "Technology", "ar": "التقنية"}, "items": [{"name": {"en": "ZID TECH", "ar": "زد تك"}, "logo": {"k": "zid_tech", "r": 1.0045}}]}, {"name": {"en": "Ad screens", "ar": "الشاشات الإعلانية"}, "items": [{"name": {"en": "Aladdin", "ar": "علاء الدين"}, "logo": {"k": "aladdin", "r": 2.2135}}]}]}, "footer": {"en": "An eight-day design week at Bayt Al-Jamal, Al-Qishla, on Al-Mutanabbi Street in Baghdad.", "ar": "أسبوع للتصميم يمتد ثمانية أيام في بيت الجمال، القشلة، على شارع المتنبي في بغداد."}, "people": {"total": 3200, "days": [{"day": "2026-11-27", "short": "27.11", "n": 600}, {"day": "2026-11-28", "short": "28.11", "n": 200}, {"day": "2026-11-29", "short": "29.11", "n": 400}, {"day": "2026-11-30", "short": "30.11", "n": 400}, {"day": "2026-12-01", "short": "01.12", "n": 400}, {"day": "2026-12-02", "short": "02.12", "n": 400}, {"day": "2026-12-03", "short": "03.12", "n": 400}, {"day": "2026-12-04", "short": "04.12", "n": 400}], "stats": [{"n": 26, "l": {"en": "speakers, moderators, trainers and performers", "ar": "متحدثاً ومحاوراً ومدرّباً ومؤدّياً"}}, {"n": 36, "l": {"en": "volunteers", "ar": "متطوعاً"}}, {"n": 8, "l": {"en": "people in the core team", "ar": "أعضاء في الفريق الأساسي"}}, {"n": 17, "l": {"en": "architecture students", "ar": "طالباً وطالبة من قسم العمارة"}}]}, "takepart": {"en": "Want to speak, run a workshop, show your work or volunteer next time? Leave your details.", "ar": "تودّ أن تتحدث أو تقدّم ورشة أو تعرض أعمالك أو تتطوع في النسخة القادمة؟ اترك بياناتك."}, "team": {"text": {"en": "A core team of eight and 36 volunteers in four teams held the week together: Photography & Videography, Registration, Content Creation and Operations.", "ar": "أدار الأسبوعَ فريقٌ أساسي من ثمانية أشخاص و36 متطوعاً في أربعة فرق: التصوير الفوتوغرافي والفيديو، والتسجيل، وصناعة المحتوى، والعمليات."}, "core": [{"name": {"en": "Tuqa Rammahi", "ar": "تقى رماحي"}, "role": {"en": "Co-Founder & Director", "ar": "المؤسسة المشاركة والمديرة"}, "org": {"en": "Bayt Al-Tasmeem", "ar": "بيت التصميم"}}, {"name": {"en": "Mohammad H. Atiyat", "ar": "محمد العطيات"}, "role": {"en": "Design Lead · Host · Volunteers Manager", "ar": "قائد التصميم · المقدّم · مدير المتطوعين"}, "org": {"en": "Baghdad Design Week", "ar": "أسبوع بغداد للتصميم"}}, {"name": {"en": "Younis Al-Sumaidaie", "ar": "يونس الصميدعي"}, "role": {"en": "Bayt Al-Jamal Relations", "ar": "علاقات بيت الجمال"}, "org": {"en": "Bayt Al-Jamal", "ar": "بيت الجمال"}}, {"name": {"en": "Tabarak A. Ismail", "ar": "تبارك أ. إسماعيل"}, "role": {"en": "Technical Direction", "ar": "الإدارة الفنية"}, "org": {"en": "Bayt Al-Jamal", "ar": "بيت الجمال"}}, {"name": {"en": "Karrar Alnouri", "ar": "كرار النوري"}, "role": {"en": "Bayt Al-Jamal", "ar": "بيت الجمال"}, "org": {"en": "Bayt Al-Jamal", "ar": "بيت الجمال"}}, {"name": {"en": "Zaid Alaa", "ar": "زيد علاء"}, "role": {"en": "Design Market booth design", "ar": "تصميم أكشاك سوق التصميم"}, "org": {"en": "Rhythm Studio", "ar": "ريذم ستوديو"}}, {"name": {"en": "Hind Mohammed", "ar": "هند محمد"}, "role": {"en": "PR · Partnerships & sponsors", "ar": "العلاقات العامة · الشراكات والرعاة"}, "org": {"en": "Uth Hub", "ar": "يوث هب"}}, {"name": {"en": "Ali Mohammed", "ar": "علي محمد"}, "role": {"en": "3D projection · 3D models for social media videos", "ar": "العرض الضوئي ثلاثي الأبعاد · نماذج ثلاثية الأبعاد لفيديوهات التواصل الاجتماعي"}, "org": {"en": "Baghdad Design Week", "ar": "أسبوع بغداد للتصميم"}}], "teams": [{"en": "Photography & Videography", "ar": "التصوير الفوتوغرافي والفيديو"}, {"en": "Registration", "ar": "التسجيل"}, {"en": "Content Creation", "ar": "صناعة المحتوى"}, {"en": "Operations", "ar": "العمليات"}]}, "thanks": {"en": "To everyone who walked into Bayt Al-Jamal; to the speakers, trainers, designers, students and exhibitors; to our partners and supporters; and to the volunteers who held the week together: thank you. See you at the next Baghdad Design Week.", "ar": "إلى كل من دخل بيت الجمال؛ إلى المتحدثين والمدرّبين والمصممين والطلبة والعارضين؛ إلى شركائنا وداعمينا؛ وإلى المتطوعين الذين حملوا الأسبوع معاً: شكراً لكم. نلتقي في أسبوع بغداد للتصميم القادم."}, "join": {"text": {"en": "Speak in a talk or panel, run a workshop, answer the next open call, take a stand in the Design Market, volunteer, or partner with us. Leave your details and the team will contact you when the next edition opens.", "ar": "تحدّث في جلسة أو لقاء، قدّم ورشة، شارك في الدعوة المفتوحة القادمة، احجز جناحاً في سوق التصميم، تطوّع، أو كن شريكاً لنا. اترك بياناتك وسيتواصل معك الفريق عند انطلاق النسخة القادمة."}, "roles": [{"en": "Speak in a talk or panel", "ar": "التحدث في جلسة أو لقاء"}, {"en": "Run a workshop", "ar": "تقديم ورشة"}, {"en": "Show work in the open call or an exhibition", "ar": "المشاركة بأعمال في الدعوة المفتوحة أو المعارض"}, {"en": "A stand in the Design Market", "ar": "جناح في سوق التصميم"}, {"en": "Volunteer", "ar": "التطوع"}, {"en": "Partner or sponsor", "ar": "الشراكة أو الرعاية"}, {"en": "Something else", "ar": "أمر آخر"}], "form_url": ""}}</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const T = o => o ? `<span class="en">${esc(o.en)}</span><span class="ar" lang="ar">${esc(o.ar || o.en)}</span>` : '';
+const L = (en, ar) => ({en, ar});
+const $ = id => document.getElementById(id);
+const logoImgs = (l, alt = '') => `<img class="li" src="assets/logos/ink/${esc(l.k)}.svg" alt="${esc(alt)}"><img class="lc" src="assets/logos/cream/${esc(l.k)}.svg" alt="${esc(alt)}">`;
+const both = (en, ar, tag = 'h1') => `<${tag} class="both"><span class="x-en">${esc(en)}</span><span class="x-ar" lang="ar">${esc(ar)}</span></${tag}>`;
+const STILL = matchMedia('(prefers-reduced-motion: reduce)');
+let current = '';
+
+/* ---------- language ---------- */
+const setLang = l => { const r = document.documentElement; r.lang = l; r.dir = l === 'ar' ? 'rtl' : 'ltr'; try { localStorage.setItem('bdw-lang', l); } catch (e) {} };
+let lg = null; try { lg = localStorage.getItem('bdw-lang'); } catch (e) {}
+setLang(lg === 'ar' ? 'ar' : 'en');
+let curTitle = null;
+const setTitle = () => { document.title = (curTitle ? (document.documentElement.lang === 'ar' ? curTitle.ar : curTitle.en) + ' · ' : '') + 'Baghdad Design Week 2026'; };
+$('lang').addEventListener('click', () => {
+  const to = document.documentElement.lang === 'ar' ? 'en' : 'ar';
+  if (STILL.matches) { setLang(to); setTitle(); return; }
+  loader(); document.documentElement.classList.add('switching');
+  setTimeout(() => { setLang(to); setTitle(); document.documentElement.classList.remove('switching'); enter(); }, 170);
+});
+
+/* ---------- saved sessions (My page), kept in this browser ---------- */
+let saved = []; try { saved = JSON.parse(localStorage.getItem('bdw-saved') || '[]'); } catch (e) {}
+if (!Array.isArray(saved)) saved = [];
+const isSaved = id => saved.includes(id);
+const HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.6 13.3a4.7 4.7 0 0 1 6.7-6.6l.7.7.7-.7a4.7 4.7 0 0 1 6.7 6.6Z"/></svg>';
+const heart = (id, t) => `<button type="button" class="heart" data-save="${esc(id)}" aria-pressed="${isSaved(id)}" aria-label="Save ${esc(t)} to My page">${HEART}</button>`;
+const countSaved = () => { $('cnt').textContent = saved.length; };
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-save]'); if (!b) return;
+  const id = b.dataset.save;
+  saved = isSaved(id) ? saved.filter(x => x !== id) : [...saved, id];
+  try { localStorage.setItem('bdw-saved', JSON.stringify(saved)); } catch (err) {}
+  document.querySelectorAll('[data-save]').forEach(x => { if (x.dataset.save === id) x.setAttribute('aria-pressed', isSaved(id)); });
+  countSaved();
+  document.querySelectorAll('.tabs .n').forEach(n => { n.textContent = saved.length; });
+  b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop');
+  if (current === 'my-page') setTimeout(() => route(true), 250);
+});
+countSaved();
+
+/* ---------- shared pieces ---------- */
+let seedN = 1;
+const banner = (en, ar, pal, sub) => `<section class="ban ${pal === 'brown' ? 'on-brown' : ''}"><canvas class="fx" data-fx="bars" data-pal="${pal}" data-seed="${seedN++ * 13}" aria-hidden="true"></canvas>
+  <div class="wrap"><div class="ttl">${both(en, ar)}${sub ? `<small>${T(sub)}</small>` : ''}</div></div></section>`;
+const ruler = (pal, seed) => `<canvas class="fx rule" data-fx="grid" data-rows="1" data-pal="${pal}" data-seed="${seed}" aria-hidden="true"></canvas>`;
+const empty = msg => `<div class="empty"><i aria-hidden="true"></i><p>${T(msg)}</p></div>`;
+const DATES = L('27 November to 4 December 2026', 'من 27 تشرين الثاني إلى 4 كانون الأول 2026');
+const DAY = Object.fromEntries(D.days.map(d => [d.id, d.label]));
+const S = Object.fromEntries(D.sessions.map(s => [s.id, s]));
+const TYPES = {enc: L('Encounter', 'لقاء'), exp: L('Experience', 'تجربة'), frm: L('Workshop', 'ورشة'), music: L('Music', 'موسيقى'), open: L('Opening', 'افتتاح')};
+const WHO = {enc: L('Speakers', 'المتحدثون'), frm: L('Trainer', 'المدرّب'), exp: L('Presented by', 'يقدّمها')};
+const cardPic = s => { const p = PHOTOS.find(x => x.page === s.id);
+  return p ? `<img class="fade" src="/_blob/${esc(p.asset)}" alt="" loading="lazy">` : '<i></i>'; };
+const card = (s, dd) => `<article class="card t-${s.type}" data-sid="${esc(s.id)}">
+  <div class="cimg"><a class="pic" href="#session-${esc(s.id)}" tabindex="-1" aria-hidden="true">${cardPic(s)}</a><span class="tag"><i></i>${T(TYPES[s.type])}</span>${heart(s.id, s.title.en)}</div>
+  <div class="cbody"><h3><a href="#session-${esc(s.id)}">${T(s.title)}</a></h3>
+  <p class="meta">${T(DAY[dd.day])}${dd.time ? ' · ' + T(dd.time) : ''}${dd.part ? ' · ' + T(dd.part) : ''}</p>
+  ${s.people ? `<p class="who">${s.people.map(p => T(p.name)).join(' · ')}</p>` : ''}
+  <a class="more" href="#session-${esc(s.id)}">${T(L('Read more', 'اقرأ المزيد'))}</a></div></article>`;
+const galPic = day => { const ps = photosFor('day-' + day).slice(0, 4);
+  return ps.length ? `<span class="mos n${ps.length}">${ps.map(p => `<img class="fade" src="/_blob/${esc(p.asset)}" alt="" loading="lazy">`).join('')}</span>`
+    : '<span class="mos ph4"><i></i><i></i><i></i><i></i></span>'; };
+const galCount = day => { const n = photosFor('day-' + day).length;
+  return n ? T(L(`${n} photo${n === 1 ? '' : 's'}`, `${n} صورة`)) : T(L('Photos to come', 'الصور قريباً')); };
+const galCard = day => `<article class="card gcard" data-gday="${esc(day)}">
+  <div class="cimg"><a class="pic" href="#gallery-${esc(day)}" tabindex="-1" aria-hidden="true">${galPic(day)}</a><span class="tag"><i></i>${T(L('Gallery', 'معرض الصور'))}</span></div>
+  <div class="cbody"><h3><a href="#gallery-${esc(day)}">${T(L(`Photos from ${DAY[day].en}`, `صور ${DAY[day].ar}`))}</a></h3>
+  <p class="meta gn">${galCount(day)}</p>
+  <a class="more" href="#gallery-${esc(day)}">${T(L('Open the gallery', 'افتح المعرض'))}</a></div></article>`;
+const galleryView = day => {
+  if (!DAY[day]) return null;
+  progDay = day;                                   // back to the programme lands on this day
+  return [banner(`Photos from ${DAY[day].en}`, `صور ${DAY[day].ar}`, 'blue', DATES) + `<section class="band"><div class="wrap">
+    <a class="back" href="#programme">${T(L('Back to the programme', 'العودة إلى البرنامج'))}</a>
+    ${photoBlock('day-' + day, 'day', L('Photos', 'الصور'))}</div></section>`, L(`Photos from ${DAY[day].en}`, `صور ${DAY[day].ar}`)];
+};
+const cardsFor = pairs => `<div class="cards">${pairs.map(([day, id]) => card(S[id], S[id].days.find(d => d.day === day))).join('')}</div>`;
+const venue = () => `<div class="venue"><span class="mut">${T(L('Venue', 'المكان'))}</span><b>${T(D.venue.name)}</b><span>${T(D.venue.place)}</span>
+  <a href="${esc(D.venue.osm)}">${T(L('Open in OpenStreetMap', 'افتح في OpenStreetMap'))}</a></div>`;
+const sized = (l, name) => { const h = Math.round(Math.max(14, Math.min(46, Math.sqrt(2300 / l.r))));
+  return ['ink', 'cream'].map((c, i) => `<img class="${i ? 'lc' : 'li'}" src="assets/logos/${c}/${esc(l.k)}.svg" alt="${esc(name)}" style="height:${h}px">`).join(''); };
+const wall = tiers => `<div class="pw">${tiers.map(t => `<div class="ps s${Math.min(t.items.length, 8)}"><h3>${T(t.name)}<small>${t.items.length}</small></h3>${
+  t.items.map(p => `<div class="pc" title="${esc(p.name.en)}">${p.logo ? sized(p.logo, p.name.en) : `<span class="pn">${T(p.name)}</span>`}</div>`).join('')}</div>`).join('')}</div>`;
+const figs = () => `<div class="figs">${D.figures.map(f => `<div><b>${esc(f.n)}</b>${T(f.l)}</div>`).join('')}</div>`;
+const facts = () => `<dl>${D.facts.map(f => `<div><dt>${T(f.k)}</dt><dd>${T(f.v)}</dd></div>`).join('')}</dl>`;
+const formats = () => `<div class="fmts">${D.formats.map(f => `<div><h3>${T(f.name)}</h3><p>${T(f.text)}</p></div>`).join('')}</div>`;
+
+/* ---------- the week in people (Everyone Involved sheet) ---------- */
+const fmt = n => Number(n).toLocaleString('en-US');
+const peopleBand = () => { const P = D.people;
+  const first = P.days[0];
+  return `<section class="cream wip"><div class="band"><div class="wrap">${both('The week in people', 'الأسبوع بالناس', 'h2')}
+    <div class="big"><div><b class="n">${fmt(P.total)}</b><p class="lead">${T(L(`visitors over the eight days, ${fmt(first.n)} of them on the opening day.`, `زائر على مدى الأيام الثمانية، منهم ${fmt(first.n)} في يوم الافتتاح.`))}</p></div>
+      <div class="stats">${P.stats.map(s => `<div><b>${fmt(s.n)}</b>${T(s.l)}</div>`).join('')}</div></div>
+    <p class="src">${T(L("Visitors: the organisers' count. Most people walked in from Al-Mutanabbi Street, so the numbers are rounded.", 'الزوار: بحسب عدّ المنظّمين. دخل معظم الناس من شارع المتنبي، لذا فالأرقام تقريبية.'))}</p></div></div></section>`; };
+
+/* ---------- photos: editors add them on the page itself; everyone sees them ---------- */
+let PHOTOS = [], assetsApi = null, canEdit = false;
+const photosAt = page => PHOTOS.filter(p => p.page === page);
+const photosFor = page => {           // a day's gallery also shows the photos of that day's sessions
+  if (!page.startsWith('day-')) return photosAt(page);
+  const ids = D.order.filter(([d]) => d === page.slice(4)).map(x => x[1]);
+  return PHOTOS.filter(p => p.page === page || ids.includes(p.page));
+};
+const PH_EMPTY = {session: L('Photos from this session will be added here.', 'ستُضاف صور هذه الجلسة هنا.'), day: L('Photos from this day will be added here.', 'ستُضاف صور هذا اليوم هنا.'),
+  page: L('Photos will be added here.', 'ستُضاف الصور هنا.'), week: L('Photos from the week will be added here.', 'ستُضاف صور الأسبوع هنا.')};
+const photoGrid = (list, editable) => `<div class="pgrid">${list.map(p => `<figure class="ph"><button type="button" class="ph-open" data-src="/_blob/${esc(p.asset)}" aria-label="Open photo"><img class="fade" src="/_blob/${esc(p.asset)}" alt="" loading="lazy"></button>${
+  editable && canEdit ? `<button type="button" class="ph-rm" data-rm="${esc(p.id)}">${T(L('Remove', 'حذف'))}</button>` : ''}</figure>`).join('')}</div>`;
+const photoInner = (page, kind) => {
+  const list = photosFor(page);
+  return (list.length ? photoGrid(list, true)
+    : `<div class="pgrid slots">${'<div class="ph-slot"><i></i></div>'.repeat(3)}</div><p class="mut ph-note">${T(PH_EMPTY[kind] || PH_EMPTY.page)}</p>`)
+    + (assetsApi ? `<div class="ph-add"><button type="button" class="btn" data-pick="${esc(page)}">${T(L('Add photos', 'أضف صوراً'))}</button><input type="file" class="vh" data-up="${esc(page)}" accept="image/*" multiple tabindex="-1" aria-hidden="true"><span class="st" data-ust="${esc(page)}" role="status"></span></div>` : '');
+};
+const photoBlock = (page, kind = 'session', title) => `<section class="phs" data-page="${esc(page)}" data-kind="${kind}"><h2 class="sec">${T(title || L('Photos', 'الصور'))}</h2><div class="phs-in">${photoInner(page, kind)}</div></section>`;
+const refreshPhotos = () => {
+  if (current === 'photos') return route(true);
+  document.querySelectorAll('.card[data-sid]').forEach(c => { const s = S[c.dataset.sid]; if (s) c.querySelector('.pic').innerHTML = cardPic(s); });
+  document.querySelectorAll('.gcard[data-gday]').forEach(c => { c.querySelector('.pic').innerHTML = galPic(c.dataset.gday); c.querySelector('.gn').innerHTML = galCount(c.dataset.gday); });
+  document.querySelectorAll('.phs[data-page]').forEach(s => { s.querySelector('.phs-in').innerHTML = photoInner(s.dataset.page, s.dataset.kind); });
+  document.querySelectorAll('.phs img.fade,.cimg img.fade').forEach(img => { const on = () => img.classList.add('in'); if (img.complete) on(); else { img.onload = on; img.onerror = on; } });
+};
+document.addEventListener('click', e => {
+  const pick = e.target.closest('[data-pick]'); if (pick) { const inp = pick.parentElement.querySelector('input[data-up]'); if (inp) inp.click(); return; }
+  const o = e.target.closest('.ph-open'); if (o) { const lb = $('lbx'); lb.querySelector('img').src = o.dataset.src; lb.hidden = false; $('lbx-x').focus(); return; }
+});
+document.addEventListener('change', async e => {
+  const inp = e.target.closest('input[data-up]'); if (!inp || !inp.files.length || !assetsApi || !db) return;
+  const page = inp.dataset.up, files = [...inp.files]; inp.value = '';
+  const st = () => document.querySelector(`[data-ust="${CSS.escape(page)}"]`);
+  let done = 0;
+  for (const f of files) {
+    if (st()) sayIn(st(), L(`Uploading ${done + 1} of ${files.length}…`, `جارٍ رفع ${done + 1} من ${files.length}…`));
+    try {
+      const r = await assetsApi.upload(f, f.type ? {type: f.type} : undefined);
+      await db.collection('photos').add({page, asset: r.id, addedAt: new Date().toISOString()});
+      done++;
+    } catch (err) {
+      const code = err && err.code, msg = code === 'unsupported_type' && err.message ? L(err.message, err.message)
+        : code === 'quota_or_state' ? L('Storage is full, so no more photos can be added.', 'المساحة ممتلئة، لا يمكن إضافة صور أخرى.')
+        : code === 'not_granted' ? L('Only editors of this page can add photos.', 'يمكن لمحرّري الصفحة فقط إضافة الصور.')
+        : L('A photo could not be added. Try again.', 'تعذّرت إضافة صورة. حاول مرة أخرى.');
+      if (st()) sayIn(st(), msg, 'err'); return;
+    }
+  }
+  if (st()) sayIn(st(), L(`${done} added.`, `أُضيفت ${done}.`), 'ok');
+});
+document.addEventListener('click', async e => {
+  const b = e.target.closest('[data-rm]'); if (!b) return;
+  if (!b.dataset.sure) { b.dataset.sure = '1'; b.innerHTML = T(L('Click again to remove', 'اضغط مجدداً للحذف'));
+    setTimeout(() => { if (b.isConnected) { delete b.dataset.sure; b.innerHTML = T(L('Remove', 'حذف')); } }, 3000); return; }
+  const p = PHOTOS.find(x => x.id === b.dataset.rm); if (!p || !db) return;
+  try { await db.doc('photos/' + p.id).delete(); if (assetsApi) { try { await assetsApi.delete(p.asset); } catch (err) {} } }
+  catch (err) { b.innerHTML = T(L('Could not remove', 'تعذّر الحذف')); }
+});
+
+/* ---------- pages: each returns [html, title, after-render] ---------- */
+let progDay = D.days[0].id, progType = 'all';
+const V = {};
+V.home = () => [`<section class="hero" aria-label="Baghdad Design Week 2026"><canvas class="fx" data-fx="bars" data-pal="blue" data-seed="7" aria-hidden="true"></canvas>
+  <div class="panel"><img src="assets/logos/cream/bdw.svg" alt="Baghdad Design Week logo"></div></section>
+  <section class="band"><div class="wrap">${both('Baghdad Design Week 2026', 'أسبوع بغداد للتصميم 2026')}
+    <p class="when">${T(L('27 November to 4 December 2026 · Bayt Al-Jamal, Al-Qishla, Al-Mutanabbi Street, Baghdad', 'من 27 تشرين الثاني إلى 4 كانون الأول 2026 · بيت الجمال، القشلة، شارع المتنبي، بغداد'))}</p>
+    <div class="cols home"><div><p class="lead">${T(D.intro)}</p><div class="btns">
+      <a class="btn pri" href="#programme">${T(L('Browse the programme', 'تصفّح البرنامج'))}</a><a class="btn" href="#take-part">${T(L('Take part next time', 'شارك في النسخة القادمة'))}</a></div></div>
+    ${figs()}</div></div></section>
+  ${peopleBand()}
+  ${ruler('blue', 3)}
+  <section class="band"><div class="wrap"><h2 class="sec">${T(L('Highlights', 'أبرز ما في الأسبوع'))}</h2><div class="hls">
+    <a class="hl" href="#programme"><div class="im" style="--c:var(--brown);--k:var(--cream)"><i></i></div><b>${T(L('Programme', 'البرنامج'))}</b><span>${T(L('Encounters, Experiences and workshops', 'لقاءات وتجارب وورش'))}</span></a>
+    <a class="hl" href="#iraq-2126"><div class="im">${D.iraq2126.posters[0] ? `<img class="fade" src="${esc(D.iraq2126.posters[0].src)}" alt="">` : ''}</div><b>${T(L('Iraq 2126', 'العراق 2126'))}</b><span>${T(L('The poster exhibition', 'معرض الملصقات'))}</span></a>
+    <a class="hl" href="#architecture"><div class="im" style="--c:var(--cb);--k:var(--brown)"><i></i></div><b>${T(L("Architecture students' gallery", 'معرض طلبة العمارة'))}</b><span>${T(L('University of Baghdad', 'جامعة بغداد'))}</span></a>
+    <a class="hl" href="#market"><div class="im" style="--c:var(--blue);--k:var(--brown)"><i></i></div><b>${T(L('Design Market', 'سوق التصميم'))}</b><span>${T(L('Studios, makers and food', 'استوديوهات وصنّاع وضيافة'))}</span></a>
+  </div></div></section>
+  ${ruler('brown', 4)}
+  <section class="bb dk"><div class="band"><div class="wrap">${both('Organisers & venue', 'المنظّمون والمكان', 'h2')}
+    <div class="orgs">${D.organisers.map(o => `<div class="org"><div class="lg">${o.logo ? logoImgs(o.logo, o.name.en) : ''}</div><p class="role mut">${T(o.role)}</p><h3>${T(o.name)}</h3><p>${T(o.text)}</p></div>`).join('')}</div></div></div></section>`];
+
+V.about = () => [banner('About the week', 'عن الأسبوع', 'brown') + `<section class="band"><div class="wrap">
+    <div class="cols" style="margin-top:0"><p class="lead">${T(D.intro)}</p>${facts()}</div>
+    <h2 class="sec" style="margin-top:40px">${T(L('Formats', 'أشكال البرنامج'))}</h2>${formats()}</div></section>
+  ${ruler('blue', 41)}<section class="band blue lt"><div class="wrap two">${both('Academic partner: University of Sulaymaniyah', 'الشريك الأكاديمي: جامعة السليمانية', 'h2')}<p class="lead">${T(D.sul)}</p></div></section>`, L('About', 'عن الأسبوع')];
+
+V.letter = () => [banner('Letter from the directors', 'رسالة الإدارة', 'brown') + `<section class="band"><div class="wrap">${
+  D.letter ? `<p class="lead">${T(D.letter)}</p>` : empty(L('The letter from the directors will be published here.', 'ستُنشر رسالة الإدارة هنا.'))}</div></section>`, L('Letter from the directors', 'رسالة الإدارة')];
+
+V.team = () => [banner('Team', 'الفريق', 'brown') + `<section class="band"><div class="wrap"><p class="lead">${T(D.team.text)}</p>
+  <div class="core">${D.team.core.map(c => `<div><b>${T(c.name)}</b><span>${T(c.role)}</span><small>${T(c.org)}</small></div>`).join('')}</div>
+  <h2 class="sec" style="margin-top:32px;font-size:20px">${T(L('Volunteer teams', 'فرق المتطوعين'))}</h2><div class="teams">${D.team.teams.map(t => `<span>${T(t)}</span>`).join('')}</div></div></section>`, L('Team', 'الفريق')];
+
+V.partners = () => [banner('Partners', 'الشركاء', 'cream') + `<section class="band"><div class="wrap"><p class="lead">${T(D.partners.text)}</p>${wall(D.partners.tiers)}</div></section>`, L('Partners', 'الشركاء')];
+
+V.programme = () => {
+  const list = D.order.filter(([day, id]) => day === progDay && (progType === 'all' || S[id].type === progType));
+  const typeChips = [['all', L('All types', 'كل الأنواع')], ...Object.entries(TYPES)];
+  return [banner('Programme 2026', 'برنامج 2026', 'blue', DATES) + `<section class="band"><div class="wrap">
+    <div class="tabs"><a href="#programme" aria-current="page">${T(L('Sessions', 'الجلسات'))}</a><a href="#my-page">${T(L('My page', 'صفحتي'))} (<span class="n">${saved.length}</span>)</a></div>
+    <p class="wk"><span>${T(L('Open all week:', 'مفتوح طوال الأسبوع:'))}</span><a href="#iraq-2126">${T(L('Iraq 2126 exhibition', 'معرض العراق 2126'))}</a><a href="#market">${T(L('Design Market', 'سوق التصميم'))}</a><a href="#architecture">${T(L("Architecture students' gallery (from 1 December)", 'معرض طلبة العمارة (من 1 كانون الأول)'))}</a></p>
+    <div class="fl"><div class="row" role="group" aria-label="Day"><span>${T(L('Day', 'اليوم'))}</span><div class="chips">${D.days.map(d => `<button type="button" class="chip" data-day="${esc(d.id)}" aria-pressed="${d.id === progDay}">${T(d.label)}</button>`).join('')}</div></div>
+      <div class="row" role="group" aria-label="Type"><span>${T(L('Type', 'النوع'))}</span><div class="chips">${typeChips.map(([k, l]) => `<button type="button" class="chip" data-type="${k}" aria-pressed="${k === progType}">${T(l)}</button>`).join('')}</div></div></div>
+    <div class="cnt-row"><span>${list.length} ${T(L(list.length === 1 ? 'session' : 'sessions', 'جلسة'))}</span><button type="button" id="clr">${T(L('Clear filters', 'إزالة التصفية'))}</button></div>
+    ${list.length ? '' : empty(L('No talks or workshops of this type on this day. The exhibitions and the Design Market were open.', 'لا جلسات من هذا النوع في هذا اليوم. كانت المعارض وسوق التصميم مفتوحة.'))}
+    <div class="cards">${list.map(([day, id]) => card(S[id], S[id].days.find(d => d.day === day))).join('')}${galCard(progDay)}</div>
+    <div style="margin-top:32px;max-width:520px">${venue()}</div></div></section>`, L('Programme', 'البرنامج'), () => {
+      document.querySelectorAll('[data-day]').forEach(b => b.onclick = () => { progDay = b.dataset.day; loader(); route(true); });
+      document.querySelectorAll('[data-type]').forEach(b => b.onclick = () => { progType = b.dataset.type; loader(); route(true); });
+      $('clr').onclick = () => { progDay = D.days[0].id; progType = 'all'; loader(); route(true); };
+    }];
+};
+
+V['my-page'] = () => {
+  const mine = D.order.filter(([, id]) => isSaved(id)).filter(([, id], i, a) => a.findIndex(x => x[1] === id) === i);
+  return [banner('My page', 'صفحتي', 'blue') + `<section class="band"><div class="wrap">
+    <div class="tabs"><a href="#programme">${T(L('Sessions', 'الجلسات'))}</a><a href="#my-page" aria-current="page">${T(L('My page', 'صفحتي'))} (<span class="n">${saved.length}</span>)</a></div>
+    ${mine.length ? cardsFor(mine) : empty(L('You have not saved any sessions yet. Tap the heart on any session to add it here. Your list stays in this browser.', 'لم تحفظ أي جلسة بعد. اضغط على القلب في أي جلسة لإضافتها هنا. تبقى قائمتك في هذا المتصفح.'))}</div></section>`, L('My page', 'صفحتي')];
+};
+
+const sessionView = id => {
+  const s = S[id]; if (!s) return null;
+  const first = s.days[0], same = D.order.filter(([day, x]) => day === first.day && x !== id).slice(0, 3);
+  return [`<section class="band"><div class="wrap"><a class="back" href="#programme">${T(L('Back to the programme', 'العودة إلى البرنامج'))}</a>
+    <div class="sess"><div><span class="tag t-${s.type}"><i></i>${T(TYPES[s.type])}</span><h1>${T(s.title)}</h1>
+      ${s.theme ? `<p class="lead th">${T(s.theme)}</p>` : ''}
+      ${s.people ? `<h2 class="sec" style="margin:28px 0 0;font-size:20px">${T(WHO[s.type] || L('With', 'مع'))}</h2><div class="ppl">${s.people.map(p => `<div><b>${T(p.name)}</b>${p.aff && p.aff.en ? `<span>${T(p.aff)}</span>` : ''}</div>`).join('')}${s.mod ? `<div><span>${T(L('Moderator', 'المحاور'))}</span><b>${T(s.mod)}</b></div>` : ''}</div>` : ''}</div>
+    <aside class="side"><button type="button" class="save" data-save="${esc(s.id)}" aria-pressed="${isSaved(s.id)}">${HEART}${T(L('Save to My page', 'احفظ في صفحتي'))}</button>
+      <dl>${s.days.map(d => `<div><dt>${T(d.part || L('Date', 'التاريخ'))}</dt><dd>${T(DAY[d.day])}${d.time ? ' · ' + T(d.time) : ''}</dd></div>`).join('')}
+        ${s.hall ? `<div><dt>${T(L('Hall', 'القاعة'))}</dt><dd>${T(s.hall)}</dd></div>` : ''}
+        ${s.partner ? `<div><dt>${T(L('Session partner', 'شريك الجلسة'))}</dt><dd>${s.partner.logo ? sized(s.partner.logo, s.partner.name.en) : T(s.partner.name)}</dd></div>` : ''}</dl>
+      ${venue()}</aside></div>
+    ${photoBlock(s.id)}
+    ${same.length ? `<h2 class="sec" style="margin-top:44px">${T(L('More on this day', 'المزيد في هذا اليوم'))}</h2>${cardsFor(same)}` : ''}
+    </div></section>`, s.title];
+};
+
+V['iraq-2126'] = () => { const I = D.iraq2126; return [`<section class="i26"><canvas class="fx" data-fx="bars" data-pal="brown" data-seed="2126" aria-hidden="true"></canvas>
+    <div class="panel"><div><span class="en">Iraq 2126</span><span class="ar" lang="ar">العراق 2126</span><span class="s en" lang="ar">العراق 2126</span><span class="s ar">Iraq 2126</span></div></div></section>
+  <section class="band"><div class="wrap"><div class="two"><p class="lead">${T(I.text)}</p><div><p class="note">${T(I.jury_text)}</p></div></div>
+    <h3 class="sub">${T(L('From the exhibition', 'من المعرض'))}</h3>
+    <div class="car" id="car" tabindex="0" aria-label="Posters">${I.posters.map(p => `<figure><img class="fade" src="${esc(p.src)}" alt="Poster by ${esc(p.name.en)}" loading="lazy"><figcaption>${T(p.name)}</figcaption></figure>`).join('')}</div>
+    <div class="cbtn"><button type="button" id="prev" aria-label="Previous poster">‹</button><button type="button" id="next" aria-label="Next poster">›</button></div>
+    <div class="dls"><details class="dl"><summary><span>${T(L('The jury', 'لجنة التحكيم'))}</span><small>${I.jury.length}</small></summary><div class="in"><div class="jury">${I.jury.map(j => `<div><b>${T(j.name)}</b><span>${T(j.aff)}</span></div>`).join('')}</div></div></details>
+      <details class="dl"><summary><span>${T(L('Designers in the exhibition, A to Z', 'مصممو المعرض'))}</span><small>${I.designers.length}</small></summary><div class="in"><div class="names">${I.designers.map(n => `<div>${T(n)}</div>`).join('')}</div></div></details></div>
+  ${photoBlock('iraq-2126', 'page')}</div></section>`, L('Iraq 2126', 'العراق 2126'), () => {
+    const car = $('car');
+    const go = dir => { const figs = [...car.children], box = car.getBoundingClientRect(), rtl = document.documentElement.dir === 'rtl';
+      const i = figs.findIndex(f => Math.abs(f.getBoundingClientRect()[rtl ? 'right' : 'left'] - box[rtl ? 'right' : 'left']) < 30);
+      const n = Math.max(0, Math.min(figs.length - 1, (i < 0 ? 0 : i) + dir));
+      if (figs[n]) figs[n].scrollIntoView({behavior: STILL.matches ? 'auto' : 'smooth', block: 'nearest', inline: 'start'}); };
+    $('prev').onclick = () => go(-1); $('next').onclick = () => go(1);
+    car.onkeydown = e => { const rtl = document.documentElement.dir === 'rtl';
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(rtl ? -1 : 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(rtl ? 1 : -1); } };
+  }]; };
+
+V.architecture = () => [banner("Architecture students' gallery", 'معرض طلبة العمارة', 'cream') + `<section class="band"><div class="wrap"><div class="two">
+  <div><p class="lead">${T(D.arch.text)}</p><p style="margin-top:16px"><a href="#session-exp-07">${T(L("Dr. Rand Hazim Agha's Experiences talk", 'عرض د. رند حازم آغا في التجارب'))}</a></p></div>
+  <div class="dls" style="margin-top:0"><details class="dl"><summary><span>${T(L('The students', 'الطلبة'))}</span><small>${D.arch.students.length}</small></summary><div class="in"><div class="names" style="columns:2 12em">${D.arch.students.map(n => `<div>${T(n)}</div>`).join('')}</div></div></details></div>
+  </div>${photoBlock('architecture', 'page')}</div></section>`, L("Architecture students' gallery", 'معرض طلبة العمارة')];
+
+const CATC = {'Design products': 'var(--tan)', 'Food & hospitality': 'var(--dblue)', '3D products': 'var(--blue)', 'Event booth': 'var(--brown)', 'Academic': '#B39A72'};
+V.market = () => [banner('Design Market', 'سوق التصميم', 'blue') + `<section class="band"><div class="wrap"><p class="lead">${T(D.market.text)}</p>
+  <div class="tiles">${D.market.items.map(m => `<div class="tile" style="--c:${CATC[m.cat.en] || 'var(--tan)'}"><i></i><b>${T(m.name)}</b><span>${T(m.cat)}</span></div>`).join('')}</div>${photoBlock('market', 'page')}</div></section>`, L('Design Market', 'سوق التصميم')];
+
+V.archive = () => [banner('Archive', 'الأرشيف', 'cream') + `<section class="band"><div class="wrap"><div class="eds">
+  <a class="ed" href="#edition-2026"><div class="im"><img src="assets/logos/cream/bdw.svg" alt=""></div><b>${T(D.edition.title)}</b><span class="meta">${T(DATES)}</span><p>${T(D.edition.text)}</p></a></div>
+  <p class="mut" style="margin-top:28px">${T(L('Future editions will be added here.', 'ستُضاف النسخ القادمة هنا.'))}</p></div></section>`, L('Archive', 'الأرشيف')];
+
+V['edition-2026'] = () => [banner('Baghdad Design Week 2026', 'أسبوع بغداد للتصميم 2026', 'brown', DATES) + `<section class="band"><div class="wrap">
+  <div class="cols" style="margin-top:0"><p class="lead">${T(D.edition.text)}</p>${facts()}</div>
+  ${figs()}
+  <h2 class="sec" style="margin-top:40px">${T(L('Explore the edition', 'تصفّح هذه النسخة'))}</h2>
+  <div class="links">${[['#programme', L('Programme', 'البرنامج'), L('Every talk and workshop', 'كل الجلسات والورش')], ['#iraq-2126', L('Iraq 2126', 'العراق 2126'), L('The poster exhibition', 'معرض الملصقات')],
+    ['#architecture', L("Architecture students' gallery", 'معرض طلبة العمارة'), L('17 students', '17 طالباً وطالبة')], ['#market', L('Design Market', 'سوق التصميم'), L('Studios, makers and food', 'استوديوهات وصنّاع وضيافة')],
+    ['#team', L('Team', 'الفريق'), L('Core team and volunteers', 'الفريق الأساسي والمتطوعون')], ['#partners', L('Partners', 'الشركاء'), L('Everyone who made it possible', 'كل من جعل الأسبوع ممكناً')]]
+    .map(([h, a, b]) => `<a href="${h}"><b>${T(a)}</b><span>${T(b)}</span></a>`).join('')}</div>
+  <p class="lead" style="margin-top:40px">${T(D.thanks)}</p></div></section>`, L('Baghdad Design Week 2026', 'أسبوع بغداد للتصميم 2026')];
+
+const mediaPage = (key, en, ar, msg) => () => [banner(en, ar, 'blue') + `<section class="band"><div class="wrap">${
+  D.media[key].length ? D.media[key].map(x => `<p>${T(x.title)}</p>`).join('') : empty(msg)}</div></section>`, L(en, ar)];
+V.news = mediaPage('news', 'News', 'الأخبار', L('News about Baghdad Design Week will be posted here.', 'ستُنشر أخبار أسبوع بغداد للتصميم هنا.'));
+V.press = mediaPage('press', 'Press', 'الصحافة', L('Press coverage of the week will be listed here.', 'ستُدرج التغطيات الصحفية للأسبوع هنا.'));
+V.photos = () => {
+  const named = id => id.startsWith('day-') ? (DAY[id.slice(4)] && L(`Programme, ${DAY[id.slice(4)].en}`, `البرنامج، ${DAY[id.slice(4)].ar}`)) : S[id] ? S[id].title : ({'iraq-2126': L('Iraq 2126 exhibition', 'معرض العراق 2126'), architecture: L("Architecture students' gallery", 'معرض طلبة العمارة'), market: L('Design Market', 'سوق التصميم')})[id];
+  const pages = [...new Set(PHOTOS.map(p => p.page))].filter(id => id !== 'general' && named(id));
+  return [banner('Photos', 'الصور', 'blue') + `<section class="band"><div class="wrap">${photoBlock('general', 'week', L('From the week', 'من الأسبوع'))}
+    ${pages.map(id => `<section class="phs ro"><h2 class="sec"><a href="#${id.startsWith('day-') ? 'gallery-' + esc(id.slice(4)) : id === 'iraq-2126' || id === 'architecture' || id === 'market' ? id : 'session-' + esc(id)}">${T(named(id))}</a></h2>${photoGrid(photosAt(id), false)}</section>`).join('')}</div></section>`, L('Photos', 'الصور')];
+};
+V.videos = mediaPage('videos', 'Videos', 'الفيديو', L('Videos from the week will be added here.', 'ستُضاف فيديوهات الأسبوع هنا.'));
+
+V['take-part'] = () => [`<section class="join"><canvas class="fx" data-fx="bars" data-pal="blue" data-seed="77" aria-hidden="true"></canvas>
+  <div class="card2">${both('Take part next time', 'شارك في النسخة القادمة')}<p class="lead">${T(D.join.text)}</p>
+    <form id="joinf" class="fg" novalidate>
+      <label for="f-name"><span>${T(L('Name', 'الاسم'))}</span><input type="text" id="f-name" autocomplete="name" maxlength="120" required></label>
+      <label for="f-email"><span>${T(L('Email', 'البريد الإلكتروني'))}</span><input type="email" id="f-email" autocomplete="email" maxlength="160" required dir="ltr"></label>
+      <label for="f-phone"><span>${T(L('Phone (optional)', 'الهاتف (اختياري)'))}</span><input type="tel" id="f-phone" autocomplete="tel" maxlength="40" dir="ltr"></label>
+      <label for="f-city"><span>${T(L('City (optional)', 'المدينة (اختياري)'))}</span><input type="text" id="f-city" autocomplete="address-level2" maxlength="80"></label>
+      <label for="f-link" class="full"><span>${T(L('Instagram, portfolio or website (optional)', 'إنستغرام أو ملف الأعمال أو الموقع (اختياري)'))}</span><input type="text" id="f-link" maxlength="200" dir="ltr"></label>
+      <fieldset class="full"><legend>${T(L('How would you like to take part?', 'كيف تودّ أن تشارك؟'))}</legend><div class="cks">${D.join.roles.map((r, i) => `<label class="ck" for="f-role-${i}"><input type="checkbox" id="f-role-${i}" name="role" value="${esc(r.en)}">${T(r)}</label>`).join('')}</div></fieldset>
+      <label for="f-msg" class="full"><span>${T(L('Anything you would like us to know (optional)', 'ما تودّ أن نعرفه (اختياري)'))}</span><textarea id="f-msg" maxlength="1500"></textarea></label>
+      <label for="f-ok" class="ok full"><input type="checkbox" id="f-ok" required><span>${T(L('I agree that the Baghdad Design Week team may contact me about the next edition.', 'أوافق على أن يتواصل معي فريق أسبوع بغداد للتصميم بخصوص النسخة القادمة.'))}</span></label>
+      <button class="send full" type="submit" id="f-send">${T(L('Send my details', 'أرسل بياناتي'))}</button>
+      <p class="st full" id="jst" role="status" aria-live="polite"></p>
+      <p class="priv full">${T(L('Only the Baghdad Design Week organisers can read what you send. You can update your details at any time.', 'لا يطّلع على بياناتك إلا منظّمو أسبوع بغداد للتصميم، ويمكنك تعديلها في أي وقت.'))}</p>
+    </form></div></section>`, L('Take part', 'شارك معنا'), () => bindJoin()];
+
+/* ---------- search across sessions, people, partners and pages ---------- */
+const norm = s => String(s || '').toLowerCase().replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/[ً-ْ]/g, '');
+const IDX = [];
+const ix = (label, sub, href) => IDX.push({label, sub, href, k: norm([label.en, label.ar, sub && sub.en, sub && sub.ar].join(' '))});
+[['#programme', L('Programme 2026', 'برنامج 2026')], ['#iraq-2126', L('Iraq 2126 exhibition', 'معرض العراق 2126')], ['#architecture', L("Architecture students' gallery", 'معرض طلبة العمارة')],
+ ['#market', L('Design Market', 'سوق التصميم')], ['#about', L('About the week', 'عن الأسبوع')], ['#team', L('Team', 'الفريق')], ['#partners', L('Partners', 'الشركاء')],
+ ['#archive', L('Archive', 'الأرشيف')], ['#take-part', L('Take part next time', 'شارك في النسخة القادمة')], ['#news', L('News', 'الأخبار')]].forEach(([h, l]) => ix(l, L('Page', 'صفحة'), h));
+D.sessions.forEach(s => { ix(s.title, TYPES[s.type], '#session-' + s.id); (s.people || []).forEach(p => ix(p.name, s.title, '#session-' + s.id)); if (s.mod) ix(s.mod, s.title, '#session-' + s.id); });
+D.iraq2126.jury.forEach(j => ix(j.name, L('Iraq 2126 jury', 'لجنة تحكيم العراق 2126'), '#iraq-2126'));
+D.iraq2126.designers.forEach(n => ix(n, L('Iraq 2126 exhibition', 'معرض العراق 2126'), '#iraq-2126'));
+D.arch.students.forEach(n => ix(n, L("Architecture students' gallery", 'معرض طلبة العمارة'), '#architecture'));
+D.team.core.forEach(c => ix(c.name, c.role, '#team'));
+D.partners.tiers.forEach(t => t.items.forEach(p => ix(p.name, t.name, '#partners')));
+D.market.items.forEach(m => ix(m.name, L('Design Market', 'سوق التصميم'), '#market'));
+const sp = $('sp'), q = $('q'), sr = $('sr');
+const closeSearch = () => { sp.hidden = true; $('sbtn').setAttribute('aria-expanded', 'false'); };
+const doSearch = () => {
+  const t = norm(q.value.trim());
+  if (t.length < 2) { sr.innerHTML = `<p class="mut">${T(L('Type at least two letters.', 'اكتب حرفين على الأقل.'))}</p>`; return; }
+  const hits = IDX.filter(x => x.k.includes(t)).slice(0, 30);
+  sr.innerHTML = hits.length ? hits.map(x => `<a role="listitem" href="${esc(x.href)}"><b>${T(x.label)}</b>${x.sub ? `<span>${T(x.sub)}</span>` : ''}</a>`).join('')
+    : `<p class="mut">${T(L('Nothing found.', 'لا نتائج.'))}</p>`;
+};
+$('sbtn').onclick = () => { sp.hidden = !sp.hidden; $('sbtn').setAttribute('aria-expanded', !sp.hidden); if (!sp.hidden) { q.focus(); doSearch(); } };
+q.addEventListener('input', doSearch);
+document.addEventListener('keydown', e => {
+  if (e.key !== 'Escape') return;
+  if (!$('lbx').hidden) { $('lbx').hidden = true; return; }
+  const open = document.querySelector('.dd.open'); if (open) { open.classList.remove('open'); open.firstElementChild.setAttribute('aria-expanded', 'false'); open.firstElementChild.focus(); return; }
+  if (!sp.hidden) { closeSearch(); $('sbtn').focus(); }
+});
+sr.addEventListener('click', e => { if (e.target.closest('a')) closeSearch(); });
+
+/* ---------- forms: each person saves their own entry; only the organisers read them ---------- */
+let db = null, uid = null, canWrite = null;
+const ready = (async () => {
+  try {
+    const c = window.claude; if (!c || !c.use) return;
+    const [d, u] = await Promise.all([c.use('db'), c.use('user')]);
+    if (!d || !u) return;
+    uid = await u.id(); canWrite = await u.can('data.write');
+    if (uid) db = d;
+  } catch (e) {}
+})();
+const waitReady = () => Promise.race([ready, new Promise(r => setTimeout(r, 8000))]);
+const sayIn = (el, o, k) => { el.innerHTML = T(o); el.dataset.k = k || ''; };
+const OFF = L('This page cannot save your details for you yet. Until it can, send them to @baghdaddesignweeks on Instagram.', 'لا يمكن لهذه الصفحة حفظ بياناتك بعد. إلى حين ذلك، أرسلها إلى @baghdaddesignweeks على إنستغرام.');
+const bindJoin = () => {
+  const form = $('joinf'), st = $('jst'), J = D.join;
+  const MSG = {saving: L('Saving…', 'جارٍ الحفظ…'), need: L('Please add your name and a valid email, and tick the agreement box.', 'يرجى كتابة الاسم وبريد إلكتروني صحيح، وتأشير مربع الموافقة.'),
+    ok: L('Thank you. Your details are saved for the organisers. You can come back and update them at any time.', 'شكراً لك. حُفظت بياناتك لدى المنظّمين، ويمكنك العودة وتعديلها في أي وقت.'),
+    had: L('You sent your details before. They are filled in below: change anything and send again to update.', 'أرسلت بياناتك من قبل، وهي معروضة أدناه: عدّل ما تشاء وأرسل مجدداً للتحديث.'),
+    fail: L('Your details were not saved. Check your connection and try again.', 'لم تُحفظ بياناتك. تحقّق من الاتصال وحاول مرة أخرى.')};
+  const offline = () => { if (J.form_url && /^https:\/\//.test(J.form_url)) st.innerHTML = `${T(OFF)} <a href="${esc(J.form_url)}">${T(L('Open the sign-up form', 'افتح استمارة التسجيل'))}</a>`; else sayIn(st, OFF, 'err'); };
+  ready.then(async () => {
+    if (!db || !form.isConnected) return;
+    try { const snap = await db.doc('contacts/' + uid).get(); if (snap.exists && form.isConnected) {
+      const d = snap.data() || {}, put = (id, v) => { const el = $(id); if (el && !el.value && document.activeElement !== el && typeof v === 'string') el.value = v; };
+      put('f-name', d.name); put('f-email', d.email); put('f-phone', d.phone); put('f-city', d.city); put('f-link', d.link); put('f-msg', d.message);
+      if (Array.isArray(d.roles)) form.querySelectorAll('input[name=role]').forEach(x => { if (d.roles.includes(x.value)) x.checked = true; });
+      sayIn(st, MSG.had); } } catch (e) {}
+  });
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const v = id => $(id).value.trim();
+    if (!v('f-name') || !v('f-email') || !$('f-email').checkValidity() || !$('f-ok').checked) { sayIn(st, MSG.need, 'err'); return; }
+    const btn = $('f-send'); btn.disabled = true; sayIn(st, MSG.saving);
+    await waitReady();
+    if (!db || !uid || canWrite === false) { offline(); btn.disabled = false; return; }
+    try {
+      await db.doc('contacts/' + uid).set({name: v('f-name'), email: v('f-email'), phone: v('f-phone'), city: v('f-city'), link: v('f-link'), message: v('f-msg'),
+        roles: [...form.querySelectorAll('input[name=role]:checked')].map(x => x.value), consent: true, lang: document.documentElement.lang, savedAt: new Date().toISOString()});
+      sayIn(st, MSG.ok, 'ok');
+    } catch (err) { if (err && err.code === 'invalid_argument') { canWrite = false; offline(); } else sayIn(st, MSG.fail, 'err'); }
+    btn.disabled = false;
+  });
+};
+$('lbx').addEventListener('click', e => { if (!e.target.closest('img')) $('lbx').hidden = true; });
+ready.then(async () => {
+  if (!db) return;
+  try { assetsApi = await window.claude.use('assets'); } catch (e) {}
+  try { const u = await window.claude.use('user'); canEdit = !!(u && await u.canEdit()); } catch (e) {}
+  try { db.collection('photos').orderBy('addedAt').onSnapshot(s => { PHOTOS = s.docs.map(d => Object.assign({id: d.id}, d.data())); refreshPhotos(); }, () => {}); } catch (e) {}
+  refreshPhotos();
+});
+$('fabout').innerHTML = T(D.footer);
+$('ttext2').innerHTML = T(D.takepart);
+$('strip').innerHTML = D.organisers.map(o => o.logo ? `<span title="${esc(o.name.en)}">${logoImgs(o.logo, o.name.en)}</span>` : '').join('');
+
+/* ---------- motion: moving strips as backgrounds, pixel grids as section rulers (as in the videos) ---------- */
+const hsv = (h, s, v) => { const f = n => { const k = (n + h / 60) % 6; return Math.round(255 * (v - v * s * Math.max(0, Math.min(k, 4 - k, 1)))); }; return [f(5), f(3), f(1)]; };
+const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+const C = {dark: hex('#2E1D16'), brown: hex('#382318'), cream: hex('#F4E2C2'), tan: hex('#E0C592'), blue: hex('#85C6E1'), dblue: hex('#70B2C7')};
+const SH = {
+  blue: [[hsv(197, .25, .93), 14], [C.blue, 24], [hsv(196, .42, .83), 20], [C.dblue, 18], [hsv(195, .47, .71), 13], [hsv(195, .50, .64), 9]],
+  brown: [[hsv(21, .58, .15), 14], [C.dark, 20], [C.brown, 24], [hsv(21, .57, .27), 18], [hsv(21, .56, .33), 13], [hsv(21, .55, .40), 9]],
+  cream: [[hsv(39, .12, .98), 16], [C.cream, 24], [hsv(39, .27, .92), 20], [C.tan, 18], [hsv(39, .40, .83), 12], [hsv(39, .45, .77), 9]]};
+const sh = k => SH[k].map(x => x[0]);
+const BARS = {brand: [C.brown, [C.blue, C.dblue, C.tan, C.tan, C.brown]],
+              brown: [C.brown, [sh('brown')[5], sh('brown')[4], sh('brown')[3], C.brown]],
+              cream: [C.cream, [sh('cream')[5], sh('cream')[4], sh('cream')[3], sh('cream')[2], C.cream]],
+              blue: [C.blue, [sh('blue')[5], sh('blue')[4], sh('blue')[3], sh('blue')[2], C.blue]]};
+const rgb = c => `rgb(${c[0] | 0},${c[1] | 0},${c[2] | 0})`;
+const rng = seed => () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+const makeGrid = (cv, pal, R) => {
+  const cols = pal.map(p => rgb(p[0])), wsum = pal.reduce((a, p) => a + p[1], 0);
+  const pick = () => { let r = R() * wsum; for (let i = 0; i < pal.length; i++) { r -= pal[i][1]; if (r <= 0) return i; } return 0; };
+  let nc = 0, nr = 0, cells = [], last = -1;
+  return {
+    setup(w, h) { const rows = +cv.dataset.rows;
+      if (rows) { nr = rows; nc = Math.max(8, Math.round(w / (h / nr / 2.5))); } else { nc = w < 700 ? 12 : 24; nr = Math.max(2, Math.round(h / (w / nc * 2.5))); }
+      cells = Array.from({length: nc * nr}, pick); last = -1; },
+    draw(ctx, w, h, t) {
+      const step = Math.floor(t * 6); if (step === last) return;
+      if (last >= 0) for (let i = 0; i < cells.length; i++) if (R() < .3) { let n = cells[i]; while (n === cells[i]) n = pick(); cells[i] = n; }
+      last = step;
+      for (let r = 0; r < nr; r++) for (let c = 0; c < nc; c++) {
+        const x0 = Math.floor(c * w / nc), x1 = Math.floor((c + 1) * w / nc), y0 = Math.floor(r * h / nr), y1 = Math.floor((r + 1) * h / nr);
+        ctx.fillStyle = cols[cells[r * nc + c]]; ctx.fillRect(x0, y0, x1 - x0, y1 - y0); } }};
+};
+const makeBars = (cv, pal, R) => {
+  const [bg, keys] = BARS[pal], STEPS = 24;
+  const ramp = Array.from({length: STEPS}, (_, i) => { const t = i / (STEPS - 1) * (keys.length - 1), j = Math.min(Math.floor(t), keys.length - 2), f = t - j;
+    return rgb(keys[j].map((v, k) => v * (1 - f) + keys[j + 1][k] * f)); });
+  let cols = [];
+  const U = (a, b) => a + R() * (b - a), K = () => [1, 1, 1, 2, 2, 3][Math.floor(R() * 6)];
+  return {
+    setup(w, h) { const n = w < 700 ? 6 : 12;
+      cols = Array.from({length: n}, () => { const k = R(), spec = [];
+        if (k < .85) spec.push({flip: false, c: U(.35, .65), a: U(.12, .25), k: K(), ph: U(0, 6.283), k2: 2 + Math.floor(R() * 3), a2: U(0, .05), ph2: U(0, 6.283)});
+        if (k >= .25) spec.push({flip: true, c: U(.55, .8), a: U(.1, .2), k: K(), ph: U(0, 6.283), k2: 2 + Math.floor(R() * 3), a2: U(0, .05), ph2: U(0, 6.283)});
+        return spec; }); },
+    draw(ctx, w, h, t) {
+      const ph = (t % 10) / 10 * 6.283, band = Math.max(3, Math.round(h * .0222));
+      ctx.fillStyle = rgb(bg); ctx.fillRect(0, 0, w, h);
+      cols.forEach((spec, c) => { const x0 = Math.floor(c * w / cols.length), cw = Math.floor((c + 1) * w / cols.length) - x0;
+        spec.forEach(s => { const head = Math.round(h * (s.c + s.a * Math.sin(s.k * ph + s.ph) + s.a2 * Math.sin(s.k2 * ph + s.ph2)));
+          if (s.flip) { const tip = h - head; ctx.fillStyle = rgb(bg); ctx.fillRect(x0, 0, cw, Math.max(0, tip));
+            ramp.forEach((col, i) => { ctx.fillStyle = col; ctx.fillRect(x0, tip - (i + 1) * band, cw, band); }); }
+          else ramp.forEach((col, i) => { ctx.fillStyle = col; ctx.fillRect(x0, head + i * band, cw, band); }); }); }); }};
+};
+const fx = new Map(), T0 = performance.now();
+const paint = f => { if (f.w) f.eng.draw(f.ctx, f.w, f.h, (performance.now() - T0) / 1000); };
+const sizeObs = new ResizeObserver(es => es.forEach(e => { const f = fx.get(e.target); if (!f) return;
+  const r = f.cv.getBoundingClientRect(), d = Math.min(2, devicePixelRatio || 1);
+  f.w = Math.max(1, Math.round(r.width * d)); f.h = Math.max(1, Math.round(r.height * d)); f.cv.width = f.w; f.cv.height = f.h; f.eng.setup(f.w, f.h); paint(f); }));
+const seen = new IntersectionObserver(es => es.forEach(e => { const f = fx.get(e.target); if (f) f.on = e.isIntersecting; }));
+const mountFx = () => {
+  for (const [cv] of fx) if (!cv.isConnected) { sizeObs.unobserve(cv); seen.unobserve(cv); fx.delete(cv); }
+  document.querySelectorAll('canvas.fx').forEach(cv => { if (fx.has(cv)) return;
+    const R = rng(+cv.dataset.seed || 1), eng = cv.dataset.fx === 'grid' ? makeGrid(cv, SH[cv.dataset.pal], R) : makeBars(cv, cv.dataset.pal, R);
+    fx.set(cv, {cv, eng, ctx: cv.getContext('2d'), w: 0, h: 0, on: false}); sizeObs.observe(cv); seen.observe(cv); });
+};
+const loop = () => { if (!STILL.matches) for (const f of fx.values()) if (f.on) paint(f); requestAnimationFrame(loop); };
+requestAnimationFrame(loop);
+
+/* ---------- router: one page at a time, linked by #name ---------- */
+const GROUP = {about: 'about', letter: 'about', team: 'about', partners: 'about', programme: 'programme', 'my-page': 'programme', 'iraq-2126': 'programme',
+  architecture: 'programme', market: 'programme', news: 'media', press: 'media', photos: 'media', videos: 'media'};
+const route = keepScroll => {
+  const h = (location.hash || '#home').slice(1).toLowerCase();
+  let r = h.startsWith('session-') ? sessionView(h.slice(8)) : h.startsWith('gallery-') ? galleryView(h.slice(8)) : (V[h] ? V[h]() : null);
+  current = r ? h : 'home';
+  if (!r) r = V.home();
+  const [html, title, after] = r;
+  seedN = 1;
+  $('view').innerHTML = html;
+  curTitle = title || null; setTitle();
+  document.querySelectorAll('.nav [data-r]').forEach(a => { if (a.dataset.r === current) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  const g = current.startsWith('session-') || current.startsWith('gallery-') ? 'programme' : GROUP[current];
+  document.querySelectorAll('.nav .dd').forEach(d => { d.classList.toggle('cur', g === d.dataset.g); d.classList.remove('open'); d.firstElementChild.setAttribute('aria-expanded', 'false'); });
+  closeSearch();
+  if (after) after();
+  if (keepScroll !== true) { window.scrollTo(0, 0); $('view').focus({preventScroll: true}); }
+  enter();
+  mountFx();
+};
+const LDC = ['var(--blue)', 'var(--tan)', 'var(--cream)', 'var(--dblue)'];
+function loader() {
+  if (STILL.matches) return;
+  document.querySelectorAll('.ld').forEach(x => x.remove());
+  const ld = document.createElement('div'); ld.className = 'ld'; ld.setAttribute('aria-hidden', 'true');
+  ld.innerHTML = Array.from({length: 24}, (_, i) => `<i style="--i:${i};--c:${LDC[i % 4]}"></i>`).join('');
+  document.body.appendChild(ld);
+  setTimeout(() => ld.classList.add('out'), 560); setTimeout(() => ld.remove(), 900);
+}
+function enter() {
+  document.querySelectorAll('img.fade').forEach(img => { const on = () => img.classList.add('in'); if (img.complete) on(); else { img.onload = on; img.onerror = on; } });
+  if (STILL.matches) return;
+  [...$('view').children].forEach((el, i) => { el.classList.add('rise'); el.style.setProperty('--d', i); });
+  $('view').querySelectorAll('.card,.hl,.pc,.tile,.core>div,.links a,.figs>div,.org,.ed,.fmts>div,.ppl>div,.side>*,.stats>div,.ph,.ph-slot').forEach((el, i) => {
+    if (i < 48) { el.classList.add('rise'); el.style.setProperty('--d', 2 + i * .5); } });
+}
+window.addEventListener('hashchange', () => {
+  if (STILL.matches) return route();
+  loader(); $('view').classList.add('leave');
+  setTimeout(() => { route(); $('view').classList.remove('leave'); }, 150);
+});
+document.querySelectorAll('.dd>button').forEach(b => b.addEventListener('click', () => {
+  const dd = b.parentElement, open = !dd.classList.contains('open');
+  document.querySelectorAll('.dd').forEach(x => { x.classList.remove('open'); x.firstElementChild.setAttribute('aria-expanded', 'false'); });
+  dd.classList.toggle('open', open); b.setAttribute('aria-expanded', open);
+}));
+document.addEventListener('click', e => { if (!e.target.closest('.dd')) document.querySelectorAll('.dd').forEach(x => x.classList.remove('open')); });
+
+route(true);
+mountFx();
+/* splash: leaves once the page is ready (at least 0.9 s, so the pixels are seen) */
+{ const sp = $('splash'), t0 = performance.now();
+  const go = () => setTimeout(() => { sp.classList.add('done'); setTimeout(() => sp.remove(), 500); }, Math.max(0, 900 - (performance.now() - t0)));
+  if (STILL.matches) sp.remove(); else Promise.race([document.fonts ? document.fonts.ready : Promise.resolve(), new Promise(r => setTimeout(r, 1500))]).then(go); }
+}
+</script>
+</body>
+</html>
